@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="520" viewBox="0 0 400 520" role="img" aria-label="星织">
+  <defs>
+    <linearGradient id="bgG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#101020"/>
+      <stop offset="100%" stop-color="#202040"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#8890e0" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8890e0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hG" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#a8a0c8"/>
+      <stop offset="60%" stop-color="#a8a0c8ee"/>
+      <stop offset="100%" stop-color="#8880b0"/>
+    </linearGradient>
+    <linearGradient id="outG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8070a8"/>
+      <stop offset="100%" stop-color="#8070a877"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="45%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="520" fill="url(#bgG)"/>
+  <rect width="400" height="520" fill="url(#aura)"/>
+  <rect x="12" y="12" width="376" height="496" rx="16" fill="none" stroke="#8890e0" stroke-width="2" opacity="0.18"/>
+  <ellipse cx="200" cy="260" rx="130" ry="180" fill="#8890e0" opacity="0.06"/>
+  <path d="M98 172 Q82 240 78 345 Q76 420 88 475 L125 468 Q115 420 118 345 Q120 240 136 172 Z" fill="url(#hG)"/><path d="M302 172 Q318 240 322 345 Q324 420 312 475 L275 468 Q285 420 282 345 Q280 240 264 172 Z" fill="url(#hG)"/>
+  <path d="M122 298 Q146 284 200 288 Q254 284 278 298 Q298 345 302 425 L98 425 Q102 345 122 298 Z" fill="url(#outG)"/>
+  <path d="M122 298 Q104 328 98 378 Q96 398 100 425 L124 425 Q118 398 122 373 Z M278 298 Q296 328 302 378 Q304 398 300 425 L276 425 Q282 398 278 373 Z" fill="url(#outG)"/>
+  <path d="M156 290 Q200 278 244 290 Q234 300 200 298 Q166 300 156 290 Z" fill="url(#outG)" opacity="0.55"/>
+  <path d="M180 288 Q182 310 180 330 L220 330 Q218 310 220 288 Z" fill="#fff8f0"/>
+  <path d="M106 86 Q88 126 101 165 Q200 185 299 165 Q312 126 294 86 Z" fill="#fcf0f8"/><path d="M106 86 Q88 126 101 165 Q200 185 299 165 Q312 126 294 86 Z" fill="url(#sheen)"/>
+  <ellipse cx="126" cy="160" rx="18" ry="10" fill="#f0a0a0" opacity="0.12"/>
+  <ellipse cx="274" cy="160" rx="18" ry="10" fill="#f0a0a0" opacity="0.12"/>
+  <path d="M122 158 Q138 108 168 102 Q200 96 232 102 Q262 108 278 158 Q258 132 200 126 Q142 132 122 158 Z" fill="url(#hG)"/>
+  
+  <g transform="translate(164, 194)">
+    <ellipse cx="0" cy="0" rx="28" ry="32" fill="#fffef8"/>
+    <ellipse cx="0" cy="-2" rx="22" ry="23" fill="#6868c8"/>
+    <ellipse cx="0" cy="7" rx="22" ry="12" fill="#6868c8bb"/>
+    <circle cx="0" cy="0" r="12" fill="#080608"/>
+    <circle cx="-11" cy="-12" r="8" fill="#fff"/>
+    <circle cx="5" cy="6" r="5" fill="#fff" opacity="0.55"/>
+    <circle cx="-4" cy="6" r="2" fill="#fff" opacity="0.3"/>
+    <path d="M-28 -16 Q0 -29 28 -16" fill="none" stroke="#0a0808" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-28 -32 Q0 -34 28 -32" fill="#0a0810" opacity="0.12"/>
+  </g>
+  <g transform="translate(236, 194)">
+    <ellipse cx="0" cy="0" rx="28" ry="32" fill="#fffef8"/>
+    <ellipse cx="0" cy="-2" rx="22" ry="23" fill="#6868c8"/>
+    <ellipse cx="0" cy="7" rx="22" ry="12" fill="#6868c8bb"/>
+    <circle cx="0" cy="0" r="12" fill="#080608"/>
+    <circle cx="-11" cy="-12" r="8" fill="#fff"/>
+    <circle cx="5" cy="6" r="5" fill="#fff" opacity="0.55"/>
+    <circle cx="-4" cy="6" r="2" fill="#fff" opacity="0.3"/>
+    <path d="M-28 -16 Q0 -29 28 -16" fill="none" stroke="#0a0808" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-28 -32 Q0 -34 28 -32" fill="#0a0810" opacity="0.12"/>
+  </g>
+  <path d="M154 163 Q167 155 178 159" fill="none" stroke="#141010" stroke-width="2.0" stroke-linecap="round" opacity="0.55"/><path d="M222 159 Q233 155 246 163" fill="none" stroke="#141010" stroke-width="2.0" stroke-linecap="round" opacity="0.5"/>
+  <path d="M198 220 Q200 228 202 220" fill="none" stroke="#c0a090" stroke-width="0.8" stroke-linecap="round" opacity="0.35"/>
+  <ellipse cx="200" cy="248" rx="8" ry="5" fill="#d09080" opacity="0.6"/><path d="M196 247 Q200 244 204 247" fill="none" stroke="#e8b098" stroke-width="1.2" opacity="0.3"/>
+  <rect x="12" y="445" width="376" height="63" rx="0 0 16 16" fill="#0a080c" opacity="0.9"/>
+  <rect x="12" y="445" width="376" height="63" rx="0 0 16 16" fill="none" stroke="#8890e0" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="200" y="474" text-anchor="middle" font-family="Microsoft YaHei,'Noto Sans CJK SC',sans-serif" font-size="24" font-weight="800" fill="#f0e8d8">星织</text>
+  <text x="200" y="497" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#8890e0" opacity="0.65">梦境女巫 · 星织感知</text>
+</svg>

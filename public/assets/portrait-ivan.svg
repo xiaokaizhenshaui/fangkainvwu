@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="520" viewBox="0 0 400 520" role="img" aria-label="伊凡">
+  <defs>
+    <linearGradient id="bgG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0812"/>
+      <stop offset="100%" stop-color="#14102a"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#4868d0" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#4868d0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hG" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#282038"/>
+      <stop offset="60%" stop-color="#282038ee"/>
+      <stop offset="100%" stop-color="#181028"/>
+    </linearGradient>
+    <linearGradient id="outG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#202838"/>
+      <stop offset="100%" stop-color="#20283877"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="45%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="520" fill="url(#bgG)"/>
+  <rect width="400" height="520" fill="url(#aura)"/>
+  <rect x="12" y="12" width="376" height="496" rx="16" fill="none" stroke="#4868d0" stroke-width="2" opacity="0.18"/>
+  <ellipse cx="200" cy="260" rx="130" ry="180" fill="#4868d0" opacity="0.06"/>
+  <ellipse cx="200" cy="115" rx="90" ry="65" fill="url(#hG)"/>
+  <path d="M122 298 Q146 284 200 288 Q254 284 278 298 Q298 345 302 425 L98 425 Q102 345 122 298 Z" fill="url(#outG)"/>
+  <path d="M122 298 Q104 328 98 378 Q96 398 100 425 L124 425 Q118 398 122 373 Z M278 298 Q296 328 302 378 Q304 398 300 425 L276 425 Q282 398 278 373 Z" fill="url(#outG)"/>
+  <path d="M156 290 Q200 278 244 290 Q234 300 200 298 Q166 300 156 290 Z" fill="url(#outG)" opacity="0.55"/>
+  <path d="M180 288 Q182 310 180 330 L220 330 Q218 310 220 288 Z" fill="#fff8f0"/>
+  <path d="M110 90 Q92 130 105 165 Q200 185 295 165 Q308 130 290 90 Z" fill="#f8e4dc"/><path d="M110 90 Q92 130 105 165 Q200 185 295 165 Q308 130 290 90 Z" fill="url(#sheen)"/>
+  <ellipse cx="130" cy="160" rx="18" ry="10" fill="#f0a0a0" opacity="0.12"/>
+  <ellipse cx="270" cy="160" rx="18" ry="10" fill="#f0a0a0" opacity="0.12"/>
+  <path d="M122 155 Q138 106 168 100 Q200 94 232 100 Q262 106 278 155 Q258 128 200 122 Q142 128 122 155 Z" fill="url(#hG)"/>
+  
+  <g transform="translate(164, 194)">
+    <ellipse cx="0" cy="0" rx="24" ry="27" fill="#fffef8"/>
+    <ellipse cx="0" cy="-2" rx="19" ry="19" fill="#3848a8"/>
+    <ellipse cx="0" cy="6" rx="19" ry="10" fill="#3848a8bb"/>
+    <circle cx="0" cy="0" r="10" fill="#080608"/>
+    <circle cx="-9" cy="-10" r="7" fill="#fff"/>
+    <circle cx="4" cy="5" r="4" fill="#fff" opacity="0.55"/>
+    <circle cx="-4" cy="5" r="2" fill="#fff" opacity="0.3"/>
+    <path d="M-24 -13 Q0 -24 24 -13" fill="none" stroke="#0a0808" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-24 -27 Q0 -29 24 -27" fill="#0a0810" opacity="0.12"/>
+  </g>
+  <g transform="translate(236, 194)">
+    <ellipse cx="0" cy="0" rx="24" ry="27" fill="#fffef8"/>
+    <ellipse cx="0" cy="-2" rx="19" ry="19" fill="#3848a8"/>
+    <ellipse cx="0" cy="6" rx="19" ry="10" fill="#3848a8bb"/>
+    <circle cx="0" cy="0" r="10" fill="#080608"/>
+    <circle cx="-9" cy="-10" r="7" fill="#fff"/>
+    <circle cx="4" cy="5" r="4" fill="#fff" opacity="0.55"/>
+    <circle cx="-4" cy="5" r="2" fill="#fff" opacity="0.3"/>
+    <path d="M-24 -13 Q0 -24 24 -13" fill="none" stroke="#0a0808" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-24 -27 Q0 -29 24 -27" fill="#0a0810" opacity="0.12"/>
+  </g>
+  <path d="M158 161 Q171 153 182 157" fill="none" stroke="#141010" stroke-width="2.6" stroke-linecap="round" opacity="0.55"/><path d="M218 157 Q229 153 242 161" fill="none" stroke="#141010" stroke-width="2.6" stroke-linecap="round" opacity="0.5"/>
+  <path d="M198 220 Q200 228 202 220" fill="none" stroke="#c0a090" stroke-width="0.8" stroke-linecap="round" opacity="0.35"/>
+  <path d="M192 248 Q200 243 208 248" fill="none" stroke="#b08870" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+  <rect x="12" y="445" width="376" height="63" rx="0 0 16 16" fill="#0a080c" opacity="0.9"/>
+  <rect x="12" y="445" width="376" height="63" rx="0 0 16 16" fill="none" stroke="#4868d0" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="200" y="474" text-anchor="middle" font-family="Microsoft YaHei,'Noto Sans CJK SC',sans-serif" font-size="24" font-weight="800" fill="#f0e8d8">伊凡</text>
+  <text x="200" y="497" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#4868d0" opacity="0.65">情报官 · 反间谍</text>
+</svg>

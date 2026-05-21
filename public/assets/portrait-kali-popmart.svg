@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="520" viewBox="0 0 720 792" role="img" aria-label="卡莉 原创拟真人档案肖像">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#1a1028"/>
+      <stop offset="0.35" stop-color="#0a0410"/>
+      <stop offset="0.7" stop-color="#1a1028"/>
+      <stop offset="1" stop-color="#6a2860"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="28%" r="52%">
+      <stop offset="0" stop-color="#6a2860" stop-opacity="0.3"/>
+      <stop offset="0.5" stop-color="#4a1840" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#6a2860" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="skinBase" cx="48%" cy="36%" r="55%">
+      <stop offset="0" stop-color="#f0e0d8"/>
+      <stop offset="0.3" stop-color="#e4d0c4"/>
+      <stop offset="0.65" stop-color="#d0b8a8"/>
+      <stop offset="1" stop-color="#b89888"/>
+    </radialGradient>
+    <radialGradient id="skinSSS" cx="52%" cy="54%" r="42%">
+      <stop offset="0" stop-color="#d0a0b0" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#d0a0b0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skinKey" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#f8f0f0" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#f8f0f0" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="hairBase" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#1a1018"/>
+      <stop offset="0.3" stop-color="#100810"/>
+      <stop offset="0.7" stop-color="#080408"/>
+      <stop offset="1" stop-color="#040204"/>
+    </linearGradient>
+    <linearGradient id="hairHL" x1="0.2" y1="0" x2="0.8" y2="0.8">
+      <stop offset="0" stop-color="#3a2838" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#3a2838" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="50%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#60a8c0"/>
+      <stop offset="0.3" stop-color="#4088a8"/>
+      <stop offset="0.7" stop-color="#206888"/>
+      <stop offset="1" stop-color="#104868"/>
+    </radialGradient>
+    <radialGradient id="irisDepth" cx="50%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#0a2030" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#0a2030" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodysuitBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1018"/>
+      <stop offset="0.5" stop-color="#0a0408"/>
+      <stop offset="1" stop-color="#040204"/>
+    </linearGradient>
+    <linearGradient id="bodysuitHL" x1="0" y1="0" x2="1" y2="0.5">
+      <stop offset="0" stop-color="#4a3048" stop-opacity="0.35"/>
+      <stop offset="0.3" stop-color="#4a3048" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#4a3048" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#2a1820"/>
+      <stop offset="0.5" stop-color="#1a0a10"/>
+      <stop offset="1" stop-color="#0a0408"/>
+    </linearGradient>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur"/>
+      <feOffset dx="0" dy="12" result="offset"/>
+      <feFlood flood-color="#000" flood-opacity="0.45" result="color"/>
+      <feComposite in="color" in2="offset" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="moonGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="rimBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="520" fill="url(#bg)"/>
+  <rect width="360" height="792" fill="#8a4880" opacity="0.04"/>
+  <rect x="360" width="360" height="792" fill="#6a2860" opacity="0.05"/>
+  <rect width="400" height="520" fill="url(#halo)"/>
+
+  <!-- Moon/witch particles -->
+  <g opacity="0.2" filter="url(#moonGlow)">
+    <circle cx="140" cy="560" r="3" fill="#6a2860"/>
+    <circle cx="580" cy="545" r="2.5" fill="#8a4880"/>
+    <circle cx="200" cy="620" r="2" fill="#6a2860"/>
+    <circle cx="520" cy="610" r="3" fill="#4a1840"/>
+    <circle cx="300" cy="660" r="2" fill="#8a4880"/>
+    <circle cx="420" cy="650" r="2.5" fill="#6a2860"/>
+    <circle cx="100" cy="680" r="1.5" fill="#8a4880"/>
+    <circle cx="620" cy="670" r="2" fill="#6a2860"/>
+    <!-- Crescent moon shapes -->
+    <path d="M135 555 A8 8 0 1 1 135 570 A6 6 0 1 0 135 555 Z" fill="#8a4880"/>
+    <path d="M575 540 A8 8 0 1 1 575 555 A6 6 0 1 0 575 540 Z" fill="#6a2860"/>
+  </g>
+
+  <path d="M0 540 Q180 470 360 520 Q540 570 720 490 L720 792 L0 792 Z" fill="#060208" opacity="0.55"/>
+
+  <!-- Frames -->
+  <rect x="62" y="66" width="596" height="660" rx="6" fill="none" stroke="#ead8b5" stroke-opacity="0.15" stroke-width="1.5"/>
+  <rect x="82" y="86" width="556" height="620" rx="4" fill="none" stroke="#6a2860" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <g opacity="0.1" stroke="#ead8b5" stroke-width="1">
+    <line x1="120" y1="608" x2="600" y2="608"/>
+    <line x1="140" y1="628" x2="580" y2="628"/>
+    <line x1="168" y1="648" x2="552" y2="648"/>
+  </g>
+
+  <!-- Body -->
+  <g filter="url(#softShadow)">
+    <!-- Neck -->
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinBase)"/>
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinKey)"/>
+
+    <!-- Black bodysuit (Bayonetta style) -->
+    <path d="M235 515 Q275 472 330 475 L390 475 Q445 472 485 515 Q520 548 535 620 L185 620 Q200 548 235 515 Z" fill="url(#bodysuitBase)"/>
+    <path d="M235 515 Q275 472 330 475 L390 475 Q445 472 485 515 Q520 548 535 620 L185 620 Q200 548 235 515 Z" fill="url(#bodysuitHL)" opacity="0.4"/>
+
+    <!-- High collar - witch style -->
+    <path d="M300 475 Q325 460 360 463 Q395 460 420 475 Q410 486 360 484 Q310 486 300 475 Z" fill="#2a1828" opacity="0.8"/>
+    <path d="M308 477 Q332 466 360 468 Q388 466 412 477" fill="none" stroke="#4a3048" stroke-opacity="0.4" stroke-width="1"/>
+
+    <!-- Bodysuit detail - zipper -->
+    <line x1="360" y1="478" x2="360" y2="620" stroke="#4a3048" stroke-opacity="0.2" stroke-width="1.5"/>
+
+    <!-- Belt with witch buckle -->
+    <path d="M248 575 L472 575 L472 592 L248 592 Z" fill="#0a0408" opacity="0.8"/>
+    <rect x="348" y="573" width="24" height="20" rx="3" fill="#6a2860" opacity="0.45"/>
+    <!-- Witch symbol on buckle -->
+    <circle cx="360" cy="583" r="6" fill="none" stroke="#8a4880" stroke-opacity="0.5" stroke-width="1"/>
+
+    <!-- Sleeves - tight bodysuit -->
+    <path d="M235 515 Q208 540 190 575 Q180 600 187 620 L235 620 Q225 585 235 550 Z" fill="url(#bodysuitBase)" opacity="0.9"/>
+    <path d="M485 515 Q512 540 530 575 Q540 600 533 620 L485 620 Q495 585 485 550 Z" fill="url(#bodysuitBase)" opacity="0.85"/>
+
+    <!-- Sleeve cuffs - leather -->
+    <path d="M187 615 Q210 608 235 615" fill="none" stroke="#2a1820" stroke-opacity="0.5" stroke-width="3"/>
+    <path d="M485 615 Q510 608 533 615" fill="none" stroke="#2a1820" stroke-opacity="0.5" stroke-width="3"/>
+
+    <!-- Gun holsters on legs (Bayonetta signature) -->
+    <g opacity="0.35">
+      <rect x="195" y="595" width="30" height="8" rx="2" fill="#2a1820"/>
+      <rect x="495" y="595" width="30" height="8" rx="2" fill="#2a1820"/>
+    </g>
+  </g>
+
+  <!-- Face -->
+  <g filter="url(#softShadow)">
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinBase)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinSSS)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinKey)"/>
+
+    <!-- Cheekbone highlights -->
+    <ellipse cx="302" cy="315" rx="25" ry="16" fill="#e0d0e0" opacity="0.08"/>
+    <ellipse cx="418" cy="315" rx="25" ry="16" fill="#e0d0e0" opacity="0.06"/>
+
+    <!-- Nose -->
+    <path d="M353 282 Q356 312 351 336 Q359 343 369 336 Q364 312 367 282" fill="none" stroke="#b09888" stroke-opacity="0.38" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M345 334 Q352 341 360 343 Q368 341 375 334" fill="none" stroke="#b09888" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="359" y1="288" x2="357" y2="326" stroke="#f8f0f0" stroke-opacity="0.1" stroke-width="1.5"/>
+
+    <!-- LEFT EYE - Blue, behind glasses (Bayonetta) -->
+    <g transform="translate(312, 290)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#5a6878" opacity="0.12"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#f0f4f8"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#d0d8e0" opacity="0.1"/>
+      <circle cx="0" cy="2" r="12" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="12" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="10" fill="none" stroke="#206888" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3" fill="#fff" opacity="0.88"/>
+      <circle cx="2" cy="4" r="1.5" fill="#fff" opacity="0.38"/>
+      <path d="M-24 -5 Q-8 -17 0 -17 Q8 -17 24 -5" fill="#3a4858" opacity="0.28"/>
+      <path d="M-24 -3 Q-10 -15 0 -15 Q10 -15 24 -3" fill="none" stroke="#1a2838" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-20 10 Q0 15 20 10" fill="none" stroke="#b09888" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- RIGHT EYE -->
+    <g transform="translate(408, 290)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#5a6878" opacity="0.1"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#f0f4f8"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#d0d8e0" opacity="0.1"/>
+      <circle cx="0" cy="2" r="12" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="12" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="10" fill="none" stroke="#206888" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3" fill="#fff" opacity="0.88"/>
+      <circle cx="2" cy="4" r="1.5" fill="#fff" opacity="0.38"/>
+      <path d="M-24 -5 Q-8 -17 0 -17 Q8 -17 24 -5" fill="#3a4858" opacity="0.24"/>
+      <path d="M-24 -3 Q-10 -15 0 -15 Q10 -15 24 -3" fill="none" stroke="#1a2838" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-20 10 Q0 15 20 10" fill="none" stroke="#b09888" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- GLASSES - Bayonetta signature round frames -->
+    <g opacity="0.7">
+      <ellipse cx="312" cy="290" rx="28" ry="20" fill="none" stroke="#2a1828" stroke-width="3"/>
+      <ellipse cx="408" cy="290" rx="28" ry="20" fill="none" stroke="#2a1828" stroke-width="3"/>
+      <line x1="340" y1="288" x2="380" y2="288" stroke="#2a1828" stroke-width="2.5"/>
+      <line x1="284" y1="286" x2="268" y2="280" stroke="#2a1828" stroke-width="2"/>
+      <line x1="436" y1="286" x2="452" y2="280" stroke="#2a1828" stroke-width="2"/>
+      <!-- Lens tint -->
+      <ellipse cx="312" cy="290" rx="26" ry="18" fill="#1a1028" opacity="0.15"/>
+      <ellipse cx="408" cy="290" rx="26" ry="18" fill="#1a1028" opacity="0.12"/>
+    </g>
+
+    <!-- Eyebrows - sharp, confident -->
+    <path d="M280 266 Q302 248 338 256" fill="none" stroke="#1a1018" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M382 256 Q418 248 440 266" fill="none" stroke="#1a1018" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Lips - confident, seductive smile -->
+    <path d="M334 380 Q348 372 360 372 Q372 372 386 380" fill="#a06868" opacity="0.55"/>
+    <path d="M334 380 Q344 388 360 390 Q376 388 386 380" fill="#905858" opacity="0.45"/>
+    <path d="M340 378 Q352 374 360 374 Q368 374 380 378" fill="#b88888" opacity="0.25"/>
+
+    <!-- Ears -->
+    <path d="M266 292 Q252 292 252 312 Q252 332 264 335" fill="url(#skinBase)" stroke="#b09888" stroke-opacity="0.15" stroke-width="1"/>
+    <path d="M454 292 Q468 292 468 312 Q468 332 456 335" fill="url(#skinBase)" stroke="#b09888" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+
+  <!-- HAIR - Black, very long, flowing (Bayonetta style) -->
+  <g>
+    <!-- Hair shadow -->
+    <path d="M240 260 Q240 140 360 130 Q480 140 480 260 Q480 200 460 170 Q430 130 360 120 Q290 130 260 170 Q240 200 240 260 Z" fill="#040204" opacity="0.4"/>
+
+    <!-- Hair base volume -->
+    <path d="M238 270 C235 190 260 145 310 122 C345 108 375 108 410 122 C460 145 485 190 482 270 C488 230 490 185 475 155 C455 118 415 98 360 95 C305 98 265 118 245 155 C230 185 232 230 238 270 Z" fill="url(#hairBase)"/>
+    <path d="M238 270 C235 190 260 145 310 122 C345 108 375 108 410 122 C460 145 485 190 482 270 C488 230 490 185 475 155 C455 118 415 98 360 95 C305 98 265 118 245 155 C230 185 232 230 238 270 Z" fill="url(#hairHL)" opacity="0.35"/>
+
+    <!-- Very long strands - left (Bayonetta's signature flowing hair) -->
+    <path d="M248 258 Q244 320 240 400 Q238 480 246 560 Q254 485 256 400 Q258 320 252 270 Z" fill="#100810" opacity="0.6"/>
+    <path d="M256 242 Q252 310 250 390 Q248 470 256 550 Q264 465 266 390 Q268 310 260 255 Z" fill="#080408" opacity="0.55"/>
+    <path d="M262 228 Q260 295 258 380 Q256 460 264 540 Q272 455 274 380 Q276 295 266 240 Z" fill="#1a1018" opacity="0.5"/>
+
+    <!-- Very long strands - right -->
+    <path d="M472 258 Q476 320 480 400 Q482 480 474 560 Q466 485 464 400 Q462 320 468 270 Z" fill="#080408" opacity="0.55"/>
+    <path d="M464 242 Q468 310 470 390 Q472 470 464 550 Q456 465 454 390 Q452 310 458 255 Z" fill="#100810" opacity="0.5"/>
+    <path d="M458 228 Q460 295 462 380 Q464 460 456 540 Q448 455 446 380 Q444 295 454 240 Z" fill="#1a1018" opacity="0.55"/>
+
+    <!-- Volume on top -->
+    <path d="M308 125 Q325 108 348 112 Q338 118 325 132 Z" fill="#1a1018" opacity="0.6"/>
+    <path d="M342 118 Q362 105 382 114 Q372 116 358 126 Z" fill="#100810" opacity="0.55"/>
+    <path d="M378 120 Q398 110 412 125 Q402 124 390 132 Z" fill="#1a1828" opacity="0.5"/>
+
+    <!-- Hair highlights - purple sheen -->
+    <path d="M280 150 Q320 135 360 140" stroke="#3a2838" stroke-opacity="0.3" stroke-width="2" fill="none"/>
+    <path d="M360 138 Q400 130 430 148" stroke="#2a1828" stroke-opacity="0.25" stroke-width="1.5" fill="none"/>
+
+    <!-- Forehead strands - sleek, styled -->
+    <path d="M298 235 Q294 212 302 192 Q310 212 304 238 Z" fill="#100810" opacity="0.5"/>
+    <path d="M335 230 Q332 205 340 185 Q346 208 338 232 Z" fill="#1a1018" opacity="0.45"/>
+    <path d="M385 230 Q388 205 395 188 Q400 210 392 232 Z" fill="#080408" opacity="0.45"/>
+    <path d="M420 238 Q426 215 432 195 Q435 218 428 242 Z" fill="#100810" opacity="0.5"/>
+
+    <!-- Bayonetta's signature center part with volume -->
+    <path d="M350 230 Q348 205 355 185 Q362 205 358 232 Z" fill="#100810" opacity="0.55"/>
+    <path d="M365 230 Q368 205 375 185 Q380 208 372 232 Z" fill="#1a1018" opacity="0.5"/>
+
+    <!-- Hair flowing past shoulders (very long) -->
+    <path d="M240 350 Q235 420 232 500 Q230 560 238 600 Q248 560 250 500 Q252 420 248 360 Z" fill="#080408" opacity="0.45"/>
+    <path d="M480 350 Q485 420 488 500 Q490 560 482 600 Q472 560 470 500 Q468 420 472 360 Z" fill="#080408" opacity="0.4"/>
+  </g>
+
+  <!-- Rim light - purple -->
+  <path d="M260 282 C260 212 296 164 355 164" fill="none" stroke="#6a2860" stroke-opacity="0.12" stroke-width="3" filter="url(#rimBlur)"/>
+  <path d="M460 282 C460 212 424 164 365 164" fill="none" stroke="#6a2860" stroke-opacity="0.08" stroke-width="2" filter="url(#rimBlur)"/>
+
+  <!-- Decorative marks -->
+  <g transform="translate(94,94)" opacity="0.85">
+    <!-- Witch moon symbol -->
+    <path fill="#6a2860" d="M50 15 A25 25 0 1 1 50 65 A18 18 0 1 0 50 15 Z"/>
+    <circle fill="#6a2860" cx="50" cy="80" r="5"/>
+  </g>
+  <g transform="translate(548,94)" opacity="0.72">
+    <path stroke="#ead8b5" stroke-width="6" fill="none" d="M30 20 Q50 8 70 20 Q80 40 70 60 Q50 75 30 60 Q20 40 30 20 Z"/>
+    <circle stroke="#ead8b5" stroke-width="4" fill="none" cx="50" cy="40" r="8"/>
+  </g>
+
+  <!-- Name plate -->
+  <rect x="112" y="672" width="496" height="56" rx="4" fill="#060208" opacity="0.8" stroke="#ead8b5" stroke-opacity="0.2"/>
+  <text x="360" y="708" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="800" fill="#f7ebd0">卡莉</text>
+  <text x="360" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="8" fill="#ead8b5" opacity="0.4">ASHES</text>
+</svg>

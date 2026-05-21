@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="792" viewBox="0 0 720 792" role="img" aria-label="娜娜瓦 原创拟真人档案肖像">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#2a1820"/>
+      <stop offset="0.35" stop-color="#140a10"/>
+      <stop offset="0.7" stop-color="#2a1820"/>
+      <stop offset="1" stop-color="#eaa2a2"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="28%" r="52%">
+      <stop offset="0" stop-color="#eaa2a2" stop-opacity="0.3"/>
+      <stop offset="0.5" stop-color="#d88888" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#eaa2a2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="skinBase" cx="48%" cy="36%" r="55%">
+      <stop offset="0" stop-color="#faecd8"/>
+      <stop offset="0.3" stop-color="#f2dcc4"/>
+      <stop offset="0.65" stop-color="#e4c4a4"/>
+      <stop offset="1" stop-color="#cca484"/>
+    </radialGradient>
+    <radialGradient id="skinSSS" cx="52%" cy="54%" r="42%">
+      <stop offset="0" stop-color="#f0a890" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#f0a890" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skinKey" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff8f0" stop-opacity="0.24"/>
+      <stop offset="0.5" stop-color="#fff8f0" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="hairBase" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#f0c0a0"/>
+      <stop offset="0.3" stop-color="#e0a888"/>
+      <stop offset="0.7" stop-color="#c89070"/>
+      <stop offset="1" stop-color="#a87858"/>
+    </linearGradient>
+    <linearGradient id="hairHL" x1="0.2" y1="0" x2="0.8" y2="0.8">
+      <stop offset="0" stop-color="#f8d8c0" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f8d8c0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="50%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#e0a0b0"/>
+      <stop offset="0.3" stop-color="#c88898"/>
+      <stop offset="0.7" stop-color="#a86878"/>
+      <stop offset="1" stop-color="#884858"/>
+    </radialGradient>
+    <radialGradient id="irisDepth" cx="50%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#3a1828" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#3a1828" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dressBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0d8d8"/>
+      <stop offset="0.5" stop-color="#e8c0c0"/>
+      <stop offset="1" stop-color="#d8a8a8"/>
+    </linearGradient>
+    <linearGradient id="apron" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8f0"/>
+      <stop offset="0.5" stop-color="#f8ece0"/>
+      <stop offset="1" stop-color="#e8d8c8"/>
+    </linearGradient>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur"/>
+      <feOffset dx="0" dy="12" result="offset"/>
+      <feFlood flood-color="#000" flood-opacity="0.42" result="color"/>
+      <feComposite in="color" in2="offset" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="heartGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="rimBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="720" height="792" fill="url(#bg)"/>
+  <rect width="360" height="792" fill="#9ecfe0" opacity="0.04"/>
+  <rect x="360" width="360" height="792" fill="#eaa2a2" opacity="0.05"/>
+  <rect width="720" height="792" fill="url(#halo)"/>
+
+  <!-- Healing particles -->
+  <g opacity="0.2" filter="url(#heartGlow)">
+    <circle cx="150" cy="550" r="3" fill="#eaa2a2"/>
+    <circle cx="570" cy="540" r="2.5" fill="#f0b8b8"/>
+    <circle cx="200" cy="620" r="2" fill="#eaa2a2"/>
+    <circle cx="520" cy="610" r="3" fill="#d88888"/>
+    <circle cx="300" cy="660" r="2" fill="#f0b8b8"/>
+    <circle cx="420" cy="650" r="2.5" fill="#eaa2a2"/>
+    <path d="M140 560 Q155 548 165 560 Q155 555 140 560 Z" fill="#eaa2a2"/>
+    <path d="M560 545 Q575 533 585 545 Q575 540 560 545 Z" fill="#d88888"/>
+  </g>
+
+  <path d="M0 540 Q180 480 360 530 Q540 580 720 500 L720 792 L0 792 Z" fill="#0a0608" opacity="0.55"/>
+
+  <!-- Frames -->
+  <rect x="62" y="66" width="596" height="660" rx="6" fill="none" stroke="#ead8b5" stroke-opacity="0.15" stroke-width="1.5"/>
+  <rect x="82" y="86" width="556" height="620" rx="4" fill="none" stroke="#eaa2a2" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <g opacity="0.1" stroke="#ead8b5" stroke-width="1">
+    <line x1="120" y1="608" x2="600" y2="608"/>
+    <line x1="140" y1="628" x2="580" y2="628"/>
+    <line x1="168" y1="648" x2="552" y2="648"/>
+  </g>
+
+  <!-- Body -->
+  <g filter="url(#softShadow)">
+    <!-- Neck -->
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinBase)"/>
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinKey)"/>
+
+    <!-- Dress -->
+    <path d="M238 515 Q278 472 330 475 L390 475 Q442 472 482 515 Q515 548 525 620 L195 620 Q205 548 238 515 Z" fill="url(#dressBase)"/>
+
+    <!-- Apron -->
+    <path d="M280 498 Q360 488 440 498 Q448 540 442 590 L278 590 Q272 540 280 498 Z" fill="url(#apron)" opacity="0.7"/>
+    <path d="M300 500 Q360 494 420 500" fill="none" stroke="#d8c0b0" stroke-opacity="0.4" stroke-width="1"/>
+
+    <!-- Collar -->
+    <path d="M320 475 Q340 468 360 470 Q380 468 400 475 L394 486 Q360 482 326 486 Z" fill="#f0e0d8" opacity="0.7"/>
+
+    <!-- Belt with medical pouch -->
+    <path d="M250 575 L470 575 L470 588 L250 588 Z" fill="#d8a0a0" opacity="0.6"/>
+    <rect x="340" y="572" width="20" height="18" rx="3" fill="#e8c0c0" opacity="0.5"/>
+    <circle cx="350" cy="581" r="4" fill="#eaa2a2" opacity="0.6"/>
+
+    <!-- Sleeves -->
+    <path d="M238 515 Q212 535 192 575 Q182 598 188 620 L232 620 Q225 585 238 550 Z" fill="url(#dressBase)" opacity="0.9"/>
+    <path d="M482 515 Q508 535 528 575 Q538 598 532 620 L488 620 Q495 585 482 550 Z" fill="url(#dressBase)" opacity="0.85"/>
+
+    <!-- Sleeve cuffs -->
+    <path d="M188 615 Q210 608 232 615" fill="none" stroke="#f0e0d8" stroke-opacity="0.5" stroke-width="1.5"/>
+    <path d="M488 615 Q510 608 532 615" fill="none" stroke="#f0e0d8" stroke-opacity="0.5" stroke-width="1.5"/>
+
+    <!-- Healing cross on apron -->
+    <g opacity="0.4">
+      <rect x="355" y="520" width="10" height="30" rx="2" fill="#eaa2a2"/>
+      <rect x="345" y="530" width="30" height="10" rx="2" fill="#eaa2a2"/>
+    </g>
+  </g>
+
+  <!-- Face -->
+  <g filter="url(#softShadow)">
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinBase)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinSSS)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinKey)"/>
+
+    <!-- Cheek blush - youthful rosy -->
+    <ellipse cx="304" cy="328" rx="22" ry="14" fill="#f0a890" opacity="0.22"/>
+    <ellipse cx="416" cy="328" rx="22" ry="14" fill="#f0a890" opacity="0.18"/>
+
+    <!-- Nose -->
+    <path d="M353 282 Q356 312 351 336 Q359 343 369 336 Q364 312 367 282" fill="none" stroke="#c8a880" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M345 334 Q352 341 360 343 Q368 341 375 334" fill="none" stroke="#c8a880" stroke-opacity="0.25" stroke-width="1"/>
+
+    <!-- LEFT EYE - Pink, warm, youthful -->
+    <g transform="translate(312, 290)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#7a6a50" opacity="0.12"/>
+      <ellipse cx="0" cy="2" rx="25" ry="14" fill="#f8f4ee"/>
+      <ellipse cx="0" cy="2" rx="25" ry="14" fill="#d8d0c0" opacity="0.1"/>
+      <circle cx="0" cy="2" r="12.5" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="12.5" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="10.5" fill="none" stroke="#a86878" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3.2" fill="#fff" opacity="0.92"/>
+      <circle cx="3" cy="4" r="1.5" fill="#fff" opacity="0.45"/>
+      <path d="M-25 -5 Q-8 -18 0 -18 Q8 -18 25 -5" fill="#5a4830" opacity="0.25"/>
+      <path d="M-25 -3 Q-12 -16 0 -16 Q12 -16 25 -3" fill="none" stroke="#3a2818" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-20 11 Q0 16 20 11" fill="none" stroke="#c8a880" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- RIGHT EYE -->
+    <g transform="translate(408, 290)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#7a6a50" opacity="0.1"/>
+      <ellipse cx="0" cy="2" rx="25" ry="14" fill="#f8f4ee"/>
+      <ellipse cx="0" cy="2" rx="25" ry="14" fill="#d8d0c0" opacity="0.1"/>
+      <circle cx="0" cy="2" r="12.5" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="12.5" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="10.5" fill="none" stroke="#a86878" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3.2" fill="#fff" opacity="0.92"/>
+      <circle cx="3" cy="4" r="1.5" fill="#fff" opacity="0.45"/>
+      <path d="M-25 -5 Q-8 -18 0 -18 Q8 -18 25 -5" fill="#5a4830" opacity="0.22"/>
+      <path d="M-25 -3 Q-12 -16 0 -16 Q12 -16 25 -3" fill="none" stroke="#3a2818" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-20 11 Q0 16 20 11" fill="none" stroke="#c8a880" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- Eyebrows - soft, youthful -->
+    <path d="M282 268 Q304 254 338 260" fill="none" stroke="#c8a088" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+    <path d="M382 260 Q416 254 438 268" fill="none" stroke="#c8a088" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Lips - cheerful smile -->
+    <path d="M334 378 Q348 370 360 370 Q372 370 386 378" fill="#d08870" opacity="0.55"/>
+    <path d="M334 378 Q344 386 360 390 Q376 386 386 378" fill="#c07860" opacity="0.45"/>
+    <path d="M340 376 Q352 372 360 372 Q368 372 380 376" fill="#e0a890" opacity="0.25"/>
+
+    <!-- Ears -->
+    <path d="M266 292 Q252 292 252 312 Q252 332 264 335" fill="url(#skinBase)" stroke="#c8a880" stroke-opacity="0.15" stroke-width="1"/>
+    <path d="M454 292 Q468 292 468 312 Q468 332 456 335" fill="url(#skinBase)" stroke="#c8a880" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+
+  <!-- HAIR - Light brown, soft, youthful -->
+  <g>
+    <path d="M242 265 C240 195 265 148 312 128 C340 116 380 116 408 128 C455 148 480 195 478 265 C482 228 484 188 470 158 C452 122 418 102 360 100 C302 102 268 122 250 158 C236 188 238 228 242 265 Z" fill="url(#hairBase)"/>
+    <path d="M242 265 C240 195 265 148 312 128 C340 116 380 116 408 128 C455 148 480 195 478 265 C482 228 484 188 470 158 C452 122 418 102 360 100 C302 102 268 122 250 158 C236 188 238 228 242 265 Z" fill="url(#hairHL)" opacity="0.45"/>
+
+    <!-- Soft strands - left -->
+    <path d="M248 258 Q244 305 242 370 Q240 430 248 490 Q256 425 258 365 Q260 300 254 268 Z" fill="#e0a888" opacity="0.6"/>
+    <path d="M256 242 Q252 290 250 360 Q248 420 256 480 Q264 415 266 355 Q268 290 260 255 Z" fill="#c89070" opacity="0.55"/>
+
+    <!-- Soft strands - right -->
+    <path d="M472 258 Q476 305 478 370 Q480 430 472 490 Q464 425 462 365 Q460 300 466 268 Z" fill="#c89070" opacity="0.55"/>
+    <path d="M464 242 Q468 290 470 360 Q472 420 464 480 Q456 415 454 355 Q452 290 458 255 Z" fill="#e0a888" opacity="0.5"/>
+
+    <!-- Top volume -->
+    <path d="M308 125 Q325 108 348 112 Q338 118 325 132 Z" fill="#f0c0a0" opacity="0.6"/>
+    <path d="M342 118 Q362 105 382 114 Q372 116 358 126 Z" fill="#e0a888" opacity="0.55"/>
+    <path d="M378 120 Q398 110 412 125 Q402 124 390 132 Z" fill="#f0c8b0" opacity="0.5"/>
+
+    <!-- Hair highlights -->
+    <path d="M285 148 Q320 133 358 138" stroke="#f8d8c0" stroke-opacity="0.35" stroke-width="2" fill="none"/>
+    <path d="M362 136 Q400 128 428 146" stroke="#f0c8a8" stroke-opacity="0.3" stroke-width="1.5" fill="none"/>
+
+    <!-- Forehead strands -->
+    <path d="M296 238 Q290 215 300 192 Q310 215 304 240 Z" fill="#e0a888" opacity="0.5"/>
+    <path d="M334 232 Q330 208 340 186 Q348 210 338 235 Z" fill="#f0c0a0" opacity="0.45"/>
+    <path d="M386 232 Q390 208 398 188 Q404 212 394 235 Z" fill="#c89070" opacity="0.45"/>
+    <path d="M422 240 Q428 218 434 196 Q438 220 430 245 Z" fill="#e0a888" opacity="0.5"/>
+
+    <!-- Hair ribbon -->
+    <g opacity="0.7">
+      <path d="M250 265 Q245 275 250 285 Q255 275 258 268 Z" fill="#eaa2a2"/>
+      <path d="M250 265 Q242 270 245 280 Q248 272 250 268 Z" fill="#d88888" opacity="0.7"/>
+    </g>
+  </g>
+
+  <!-- Rim light -->
+  <path d="M260 282 C260 212 296 164 355 164" fill="none" stroke="#eaa2a2" stroke-opacity="0.12" stroke-width="3" filter="url(#rimBlur)"/>
+  <path d="M460 282 C460 212 424 164 365 164" fill="none" stroke="#eaa2a2" stroke-opacity="0.08" stroke-width="2" filter="url(#rimBlur)"/>
+
+  <!-- Decorative marks -->
+  <g transform="translate(94,94)" opacity="0.85">
+    <path fill="#eaa2a2" d="M50 20 C62 20 70 28 70 40 C70 52 62 60 50 60 C38 60 30 52 30 40 C30 28 38 20 50 20 Z M50 30 C56 30 60 34 60 40 C60 46 56 50 50 50 C44 50 40 46 40 40 C40 34 44 30 50 30 Z"/>
+    <path stroke="#eaa2a2" stroke-width="4" fill="none" d="M50 60 V80 M40 70 H60"/>
+  </g>
+  <g transform="translate(548,94)" opacity="0.6">
+    <path fill="#ead8b5" d="M50 20 C62 20 70 28 70 40 C70 52 62 60 50 60 C38 60 30 52 30 40 C30 28 38 20 50 20 Z M50 30 C56 30 60 34 60 40 C60 46 56 50 50 50 C44 50 40 46 40 40 C40 34 44 30 50 30 Z"/>
+  </g>
+
+  <!-- Name plate -->
+  <rect x="112" y="672" width="496" height="56" rx="4" fill="#0a0608" opacity="0.8" stroke="#ead8b5" stroke-opacity="0.2"/>
+  <text x="360" y="708" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="800" fill="#f7ebd0">娜娜瓦</text>
+  <text x="360" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="8" fill="#ead8b5" opacity="0.4">NANAWA</text>
+</svg>

@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="792" viewBox="0 0 720 792" role="img" aria-label="洁萝 原创拟真人档案肖像">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#2a1818"/>
+      <stop offset="0.35" stop-color="#140808"/>
+      <stop offset="0.7" stop-color="#2a1818"/>
+      <stop offset="1" stop-color="#b84a4a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="28%" r="52%">
+      <stop offset="0" stop-color="#b84a4a" stop-opacity="0.3"/>
+      <stop offset="0.5" stop-color="#983838" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#b84a4a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="skinBase" cx="48%" cy="36%" r="55%">
+      <stop offset="0" stop-color="#f8f0e8"/>
+      <stop offset="0.3" stop-color="#f0e4d8"/>
+      <stop offset="0.65" stop-color="#e0d0c0"/>
+      <stop offset="1" stop-color="#c8b8a8"/>
+    </radialGradient>
+    <radialGradient id="skinSSS" cx="52%" cy="54%" r="42%">
+      <stop offset="0" stop-color="#e8b0a0" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#e8b0a0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skinKey" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff8f0" stop-opacity="0.25"/>
+      <stop offset="0.5" stop-color="#fff8f0" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="hairBase" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#e8e0d8"/>
+      <stop offset="0.3" stop-color="#d0c8c0"/>
+      <stop offset="0.7" stop-color="#b8b0a8"/>
+      <stop offset="1" stop-color="#a09890"/>
+    </linearGradient>
+    <linearGradient id="hairHL" x1="0.2" y1="0" x2="0.8" y2="0.8">
+      <stop offset="0" stop-color="#f0e8e0" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#f0e8e0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="50%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#e06060"/>
+      <stop offset="0.3" stop-color="#c84848"/>
+      <stop offset="0.7" stop-color="#a83030"/>
+      <stop offset="1" stop-color="#881818"/>
+    </radialGradient>
+    <radialGradient id="irisDepth" cx="50%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#3a1010" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#3a1010" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dressBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2028"/>
+      <stop offset="0.5" stop-color="#1a1018"/>
+      <stop offset="1" stop-color="#0a0810"/>
+    </linearGradient>
+    <linearGradient id="lace" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#4a3848"/>
+      <stop offset="0.5" stop-color="#3a2838"/>
+      <stop offset="1" stop-color="#2a1828"/>
+    </linearGradient>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur"/>
+      <feOffset dx="0" dy="12" result="offset"/>
+      <feFlood flood-color="#000" flood-opacity="0.42" result="color"/>
+      <feComposite in="color" in2="offset" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soulGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="rimBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="720" height="792" fill="url(#bg)"/>
+  <rect width="360" height="792" fill="#9ecfe0" opacity="0.04"/>
+  <rect x="360" width="360" height="792" fill="#b84a4a" opacity="0.05"/>
+  <rect width="720" height="792" fill="url(#halo)"/>
+
+  <!-- Soul particles -->
+  <g opacity="0.2" filter="url(#soulGlow)">
+    <circle cx="140" cy="560" r="3" fill="#b84a4a"/>
+    <circle cx="580" cy="545" r="2.5" fill="#d06060"/>
+    <circle cx="200" cy="620" r="2" fill="#b84a4a"/>
+    <circle cx="520" cy="610" r="3" fill="#983838"/>
+    <circle cx="300" cy="660" r="2" fill="#d06060"/>
+    <circle cx="420" cy="650" r="2.5" fill="#b84a4a"/>
+    <circle cx="100" cy="680" r="1.5" fill="#d06060"/>
+    <circle cx="620" cy="670" r="2" fill="#b84a4a"/>
+    <path d="M140 560 Q155 548 165 560 Q155 555 140 560 Z" fill="#b84a4a"/>
+    <path d="M560 545 Q575 533 585 545 Q575 540 560 545 Z" fill="#983838"/>
+  </g>
+
+  <path d="M0 540 Q180 470 360 520 Q540 570 720 490 L720 792 L0 792 Z" fill="#060404" opacity="0.55"/>
+
+  <!-- Frames -->
+  <rect x="62" y="66" width="596" height="660" rx="6" fill="none" stroke="#ead8b5" stroke-opacity="0.15" stroke-width="1.5"/>
+  <rect x="82" y="86" width="556" height="620" rx="4" fill="none" stroke="#b84a4a" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <g opacity="0.1" stroke="#ead8b5" stroke-width="1">
+    <line x1="120" y1="608" x2="600" y2="608"/>
+    <line x1="140" y1="628" x2="580" y2="628"/>
+    <line x1="168" y1="648" x2="552" y2="648"/>
+  </g>
+
+  <!-- Body -->
+  <g filter="url(#softShadow)">
+    <!-- Neck -->
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinBase)"/>
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinKey)"/>
+
+    <!-- Church dress - dark, elegant (Doll style) -->
+    <path d="M235 515 Q275 472 330 475 L390 475 Q445 472 485 515 Q520 548 535 620 L185 620 Q200 548 235 515 Z" fill="url(#dressBase)"/>
+
+    <!-- Lace overlay -->
+    <path d="M258 500 Q360 490 462 500 Q470 540 464 590 L256 590 Q250 540 258 500 Z" fill="url(#lace)" opacity="0.4"/>
+
+    <!-- High collar - church style -->
+    <path d="M300 475 Q325 462 360 465 Q395 462 420 475 Q410 484 360 482 Q310 484 300 475 Z" fill="#e0d8d0" opacity="0.6"/>
+    <path d="M308 477 Q332 468 360 470 Q388 468 412 477" fill="none" stroke="#c0b8b0" stroke-opacity="0.5" stroke-width="1"/>
+
+    <!-- Red sash -->
+    <path d="M248 575 L472 575 L472 592 Q360 588 248 592 Z" fill="#b84a4a" opacity="0.4"/>
+    <rect x="348" y="573" width="24" height="20" rx="3" fill="#b84a4a" opacity="0.35"/>
+
+    <!-- Flowing sleeves (Doll style) -->
+    <path d="M235 515 Q205 540 185 580 Q175 605 182 620 L235 620 Q225 585 235 550 Z" fill="url(#dressBase)" opacity="0.9"/>
+    <path d="M485 515 Q515 540 535 580 Q545 605 538 620 L485 620 Q495 585 485 550 Z" fill="url(#dressBase)" opacity="0.85"/>
+
+    <!-- Sleeve cuffs with red trim -->
+    <path d="M182 615 Q208 608 235 615" fill="none" stroke="#b84a4a" stroke-opacity="0.4" stroke-width="2"/>
+    <path d="M485 615 Q512 608 538 615" fill="none" stroke="#b84a4a" stroke-opacity="0.4" stroke-width="2"/>
+
+    <!-- Church pendant -->
+    <g opacity="0.5">
+      <circle cx="360" cy="510" r="6" fill="none" stroke="#b84a4a" stroke-opacity="0.5" stroke-width="1.5"/>
+      <line x1="360" y1="504" x2="360" y2="516" stroke="#b84a4a" stroke-opacity="0.5" stroke-width="1"/>
+      <line x1="354" y1="510" x2="366" y2="510" stroke="#b84a4a" stroke-opacity="0.5" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- Face -->
+  <g filter="url(#softShadow)">
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinBase)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinSSS)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinKey)"/>
+
+    <!-- Cheekbone highlights - porcelain -->
+    <ellipse cx="302" cy="315" rx="25" ry="16" fill="#f8f0e8" opacity="0.08"/>
+    <ellipse cx="418" cy="315" rx="25" ry="16" fill="#f8f0e8" opacity="0.06"/>
+
+    <!-- Nose -->
+    <path d="M353 282 Q356 312 351 336 Q359 343 369 336 Q364 312 367 282" fill="none" stroke="#b8a898" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M345 334 Q352 341 360 343 Q368 341 375 334" fill="none" stroke="#b8a898" stroke-opacity="0.25" stroke-width="1"/>
+    <line x1="359" y1="288" x2="357" y2="326" stroke="#f8f4f0" stroke-opacity="0.1" stroke-width="1.5"/>
+
+    <!-- LEFT EYE - Crimson red, soul-piercing -->
+    <g transform="translate(312, 290)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#6a4040" opacity="0.14"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#f0e8e8"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#d8c8c0" opacity="0.1"/>
+      <circle cx="0" cy="2" r="12" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="12" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="10" fill="none" stroke="#a83030" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3" fill="#fff" opacity="0.85"/>
+      <circle cx="2" cy="4" r="1.5" fill="#fff" opacity="0.35"/>
+      <path d="M-24 -5 Q-8 -17 0 -17 Q8 -17 24 -5" fill="#4a3030" opacity="0.28"/>
+      <path d="M-24 -3 Q-10 -15 0 -15 Q10 -15 24 -3" fill="none" stroke="#2a1818" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-20 10 Q0 15 20 10" fill="none" stroke="#b8a898" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- RIGHT EYE -->
+    <g transform="translate(408, 290)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#6a4040" opacity="0.12"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#f0e8e8"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#d8c8c0" opacity="0.1"/>
+      <circle cx="0" cy="2" r="12" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="12" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="10" fill="none" stroke="#a83030" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3" fill="#fff" opacity="0.85"/>
+      <circle cx="2" cy="4" r="1.5" fill="#fff" opacity="0.35"/>
+      <path d="M-24 -5 Q-8 -17 0 -17 Q8 -17 24 -5" fill="#4a3030" opacity="0.24"/>
+      <path d="M-24 -3 Q-10 -15 0 -15 Q10 -15 24 -3" fill="none" stroke="#2a1818" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-20 10 Q0 15 20 10" fill="none" stroke="#b8a898" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- Eyebrows - elegant, tragic -->
+    <path d="M282 268 Q304 252 338 260" fill="none" stroke="#b0a098" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+    <path d="M382 260 Q416 252 438 268" fill="none" stroke="#b0a098" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Lips - pale, composed, slightly melancholic -->
+    <path d="M336 380 Q348 373 360 373 Q372 373 384 380" fill="#c0a0a0" opacity="0.45"/>
+    <path d="M336 380 Q346 387 360 390 Q374 387 384 380" fill="#b09090" opacity="0.35"/>
+    <path d="M342 378 Q352 374 360 374 Q368 374 378 378" fill="#d0b0b0" opacity="0.2"/>
+
+    <!-- Ears -->
+    <path d="M266 292 Q252 292 252 312 Q252 332 264 335" fill="url(#skinBase)" stroke="#b8a898" stroke-opacity="0.15" stroke-width="1"/>
+    <path d="M454 292 Q468 292 468 312 Q468 332 456 335" fill="url(#skinBase)" stroke="#b8a898" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+
+  <!-- HAIR - Silver/white, long elegant (Doll style) -->
+  <g>
+    <path d="M242 265 C240 192 265 148 312 128 C340 116 380 116 408 128 C455 148 480 192 478 265 C482 228 484 188 470 158 C452 122 418 102 360 100 C302 102 268 122 250 158 C236 188 238 228 242 265 Z" fill="url(#hairBase)"/>
+    <path d="M242 265 C240 192 265 148 312 128 C340 116 380 116 408 128 C455 148 480 192 478 265 C482 228 484 188 470 158 C452 122 418 102 360 100 C302 102 268 122 250 158 C236 188 238 228 242 265 Z" fill="url(#hairHL)" opacity="0.5"/>
+
+    <!-- Long strands - left -->
+    <path d="M248 258 Q244 310 240 380 Q238 440 246 510 Q254 445 256 380 Q258 310 252 270 Z" fill="#d0c8c0" opacity="0.6"/>
+    <path d="M256 242 Q252 295 250 370 Q248 440 256 500 Q264 435 266 370 Q268 295 260 255 Z" fill="#b8b0a8" opacity="0.55"/>
+    <path d="M262 228 Q260 280 258 360 Q256 430 264 490 Q272 425 274 360 Q276 280 266 240 Z" fill="#e0d8d0" opacity="0.5"/>
+
+    <!-- Long strands - right -->
+    <path d="M472 258 Q476 310 480 380 Q482 440 474 510 Q466 445 464 380 Q462 310 468 270 Z" fill="#b8b0a8" opacity="0.55"/>
+    <path d="M464 242 Q468 295 470 370 Q472 440 464 500 Q456 435 454 370 Q452 295 458 255 Z" fill="#d0c8c0" opacity="0.5"/>
+    <path d="M458 228 Q460 280 462 360 Q464 430 456 490 Q448 425 446 360 Q444 280 454 240 Z" fill="#e0dcd4" opacity="0.55"/>
+
+    <!-- Top volume -->
+    <path d="M308 125 Q325 110 348 114 Q338 118 325 132 Z" fill="#e0d8d0" opacity="0.6"/>
+    <path d="M342 118 Q362 106 382 115 Q372 116 358 126 Z" fill="#d0c8c0" opacity="0.55"/>
+    <path d="M378 120 Q398 112 412 126 Q402 124 390 132 Z" fill="#e0dcd4" opacity="0.5"/>
+
+    <!-- Hair highlights - silver sheen -->
+    <path d="M280 150 Q320 135 360 140" stroke="#f0e8e0" stroke-opacity="0.38" stroke-width="2" fill="none"/>
+    <path d="M360 138 Q400 130 430 148" stroke="#e8e0d8" stroke-opacity="0.32" stroke-width="1.5" fill="none"/>
+
+    <!-- Forehead strands -->
+    <path d="M298 235 Q294 212 302 192 Q310 212 304 238 Z" fill="#d0c8c0" opacity="0.5"/>
+    <path d="M335 230 Q332 205 340 185 Q346 208 338 232 Z" fill="#e0dcd4" opacity="0.45"/>
+    <path d="M385 230 Q388 205 395 188 Q400 210 392 232 Z" fill="#b8b0a8" opacity="0.45"/>
+    <path d="M420 238 Q426 215 432 195 Q435 218 428 242 Z" fill="#d0c8c0" opacity="0.5"/>
+
+    <!-- Church veil/ornament -->
+    <g opacity="0.5">
+      <path d="M340 148 L360 138 L380 148 L360 160 Z" fill="none" stroke="#b84a4a" stroke-width="1.5"/>
+      <circle cx="360" cy="148" r="3" fill="#b84a4a" opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- Rim light -->
+  <path d="M260 282 C260 212 296 164 355 164" fill="none" stroke="#b84a4a" stroke-opacity="0.12" stroke-width="3" filter="url(#rimBlur)"/>
+  <path d="M460 282 C460 212 424 164 365 164" fill="none" stroke="#b84a4a" stroke-opacity="0.08" stroke-width="2" filter="url(#rimBlur)"/>
+
+  <!-- Decorative marks -->
+  <g transform="translate(94,94)" opacity="0.85">
+    <circle stroke="#b84a4a" stroke-width="8" fill="none" cx="50" cy="22" r="18"/>
+    <path stroke="#b84a4a" stroke-width="8" fill="none" d="M50 42 V90 M28 60 H72"/>
+  </g>
+  <g transform="translate(548,94)" opacity="0.72">
+    <rect stroke="#ead8b5" stroke-width="8" fill="none" x="24" y="44" width="52" height="42" rx="4"/>
+    <path stroke="#ead8b5" stroke-width="8" fill="none" d="M34 44 V32 C34 12 66 12 66 32 V44"/>
+  </g>
+
+  <!-- Name plate -->
+  <rect x="112" y="672" width="496" height="56" rx="4" fill="#060404" opacity="0.8" stroke="#ead8b5" stroke-opacity="0.2"/>
+  <text x="360" y="708" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="800" fill="#f7ebd0">洁萝</text>
+  <text x="360" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="8" fill="#ead8b5" opacity="0.4">ZERO</text>
+</svg>

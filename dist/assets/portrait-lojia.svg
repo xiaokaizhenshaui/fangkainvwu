@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="792" viewBox="0 0 720 792" role="img" aria-label="洛嘉 原创拟真人档案肖像">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#2a1a10"/>
+      <stop offset="0.35" stop-color="#140a04"/>
+      <stop offset="0.7" stop-color="#2a1a10"/>
+      <stop offset="1" stop-color="#c65f3a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="28%" r="52%">
+      <stop offset="0" stop-color="#c65f3a" stop-opacity="0.3"/>
+      <stop offset="0.5" stop-color="#a84828" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#c65f3a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="skinBase" cx="48%" cy="36%" r="55%">
+      <stop offset="0" stop-color="#e8d0b8"/>
+      <stop offset="0.3" stop-color="#d8bc9c"/>
+      <stop offset="0.65" stop-color="#c8a480"/>
+      <stop offset="1" stop-color="#b08860"/>
+    </radialGradient>
+    <radialGradient id="skinSSS" cx="52%" cy="54%" r="42%">
+      <stop offset="0" stop-color="#d8a080" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#d8a080" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skinKey" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff0e0" stop-opacity="0.2"/>
+      <stop offset="0.5" stop-color="#fff0e0" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="hairBase" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#e8e0d8"/>
+      <stop offset="0.3" stop-color="#d0c8c0"/>
+      <stop offset="0.7" stop-color="#b8b0a8"/>
+      <stop offset="1" stop-color="#a09890"/>
+    </linearGradient>
+    <linearGradient id="hairHL" x1="0.2" y1="0" x2="0.8" y2="0.8">
+      <stop offset="0" stop-color="#f0e8e0" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f0e8e0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="50%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#e0a060"/>
+      <stop offset="0.3" stop-color="#c88840"/>
+      <stop offset="0.7" stop-color="#a87020"/>
+      <stop offset="1" stop-color="#885800"/>
+    </radialGradient>
+    <radialGradient id="irisDepth" cx="50%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#2a1808" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#2a1808" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="armorBase" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#5a3a28"/>
+      <stop offset="0.3" stop-color="#4a2a18"/>
+      <stop offset="0.7" stop-color="#3a1a08"/>
+      <stop offset="1" stop-color="#2a0a00"/>
+    </linearGradient>
+    <linearGradient id="armorHL" x1="0" y1="0" x2="1" y2="0.5">
+      <stop offset="0" stop-color="#c65f3a" stop-opacity="0.4"/>
+      <stop offset="0.3" stop-color="#c65f3a" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#c65f3a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4a30"/>
+      <stop offset="0.5" stop-color="#4a3020"/>
+      <stop offset="1" stop-color="#3a2010"/>
+    </linearGradient>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur"/>
+      <feOffset dx="0" dy="12" result="offset"/>
+      <feFlood flood-color="#000" flood-opacity="0.45" result="color"/>
+      <feComposite in="color" in2="offset" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sandGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="rimBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="720" height="792" fill="url(#bg)"/>
+  <rect width="360" height="792" fill="#9ecfe0" opacity="0.04"/>
+  <rect x="360" width="360" height="792" fill="#c65f3a" opacity="0.05"/>
+  <rect width="720" height="792" fill="url(#halo)"/>
+
+  <!-- Sand particles -->
+  <g opacity="0.2" filter="url(#sandGlow)">
+    <circle cx="150" cy="550" r="3" fill="#c65f3a"/>
+    <circle cx="570" cy="540" r="2.5" fill="#d87048"/>
+    <circle cx="200" cy="620" r="2" fill="#c65f3a"/>
+    <circle cx="520" cy="610" r="3" fill="#a84828"/>
+    <circle cx="300" cy="660" r="2" fill="#d87048"/>
+    <circle cx="420" cy="650" r="2.5" fill="#c65f3a"/>
+    <path d="M140 560 L155 548 L170 560 L155 555 Z" fill="#c65f3a"/>
+    <path d="M550 545 L565 533 L580 545 L565 539 Z" fill="#a84828"/>
+  </g>
+
+  <path d="M0 540 Q180 480 360 530 Q540 580 720 500 L720 792 L0 792 Z" fill="#0a0604" opacity="0.55"/>
+
+  <!-- Frames -->
+  <rect x="62" y="66" width="596" height="660" rx="6" fill="none" stroke="#ead8b5" stroke-opacity="0.15" stroke-width="1.5"/>
+  <rect x="82" y="86" width="556" height="620" rx="4" fill="none" stroke="#c65f3a" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <g opacity="0.1" stroke="#ead8b5" stroke-width="1">
+    <line x1="120" y1="608" x2="600" y2="608"/>
+    <line x1="140" y1="628" x2="580" y2="628"/>
+    <line x1="168" y1="648" x2="552" y2="648"/>
+  </g>
+
+  <!-- Body -->
+  <g filter="url(#softShadow)">
+    <!-- Neck -->
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinBase)"/>
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinKey)"/>
+
+    <!-- Desert warrior armor bodice -->
+    <path d="M240 515 Q278 472 330 475 L390 475 Q442 472 480 515 Q515 548 525 620 L195 620 Q205 548 240 515 Z" fill="url(#armorBase)"/>
+    <path d="M240 515 Q278 472 330 475 L390 475 Q442 472 480 515 Q515 548 525 620 L195 620 Q205 548 240 515 Z" fill="url(#armorHL)" opacity="0.5"/>
+
+    <!-- Leather chest harness -->
+    <path d="M270 498 Q360 488 450 498 Q458 540 452 590 L268 590 Q262 540 270 498 Z" fill="url(#leather)" opacity="0.6"/>
+    <path d="M310 500 L360 520 L410 500" fill="none" stroke="#c65f3a" stroke-opacity="0.3" stroke-width="1.5"/>
+    <line x1="360" y1="498" x2="360" y2="590" stroke="#c65f3a" stroke-opacity="0.15" stroke-width="1"/>
+
+    <!-- Shoulder pauldrons (asymmetric - Fran style) -->
+    <path d="M195 510 Q225 480 260 480 Q270 500 262 530 Q235 540 205 530 Z" fill="#5a3a28"/>
+    <path d="M200 512 Q227 486 256 486 Q264 502 258 526 Q236 534 210 526 Z" fill="url(#armorHL)" opacity="0.4"/>
+    <path d="M525 510 Q495 480 460 480 Q450 500 458 530 Q485 540 515 530 Z" fill="#4a2a18"/>
+    <path d="M520 512 Q493 486 464 486 Q456 502 462 526 Q484 534 510 526 Z" fill="url(#armorHL)" opacity="0.3"/>
+
+    <!-- Belt with beast emblem -->
+    <path d="M248 575 L472 575 L472 590 L248 590 Z" fill="#1a0a00" opacity="0.8"/>
+    <rect x="348" y="573" width="24" height="18" rx="3" fill="#c65f3a" opacity="0.5"/>
+
+    <!-- Armored sleeves -->
+    <path d="M240 515 Q215 540 198 575 Q188 598 195 620 L238 620 Q228 585 240 550 Z" fill="url(#armorBase)" opacity="0.85"/>
+    <path d="M480 515 Q505 540 522 575 Q532 598 525 620 L482 620 Q492 585 480 550 Z" fill="url(#armorBase)" opacity="0.8"/>
+
+    <!-- Arm wraps -->
+    <path d="M198 570 Q210 565 222 570 Q218 580 206 582 Z" fill="url(#leather)" opacity="0.5"/>
+    <path d="M522 570 Q510 565 498 570 Q502 580 514 582 Z" fill="url(#leather)" opacity="0.45"/>
+  </g>
+
+  <!-- Face -->
+  <g filter="url(#softShadow)">
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinBase)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinSSS)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinKey)"/>
+
+    <!-- Cheekbone highlights - tanned -->
+    <ellipse cx="302" cy="315" rx="25" ry="16" fill="#f0d8c0" opacity="0.08"/>
+    <ellipse cx="418" cy="315" rx="25" ry="16" fill="#f0d8c0" opacity="0.06"/>
+
+    <!-- Nose -->
+    <path d="M353 282 Q356 312 351 336 Q359 343 369 336 Q364 312 367 282" fill="none" stroke="#b09070" stroke-opacity="0.38" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M345 334 Q352 341 360 343 Q368 341 375 334" fill="none" stroke="#b09070" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="359" y1="288" x2="357" y2="326" stroke="#f0e0d0" stroke-opacity="0.1" stroke-width="1.5"/>
+
+    <!-- LEFT EYE - Amber/gold, fierce, wild -->
+    <g transform="translate(312, 290)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#6a5a40" opacity="0.12"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#f0e8e0"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#d0c0a8" opacity="0.1"/>
+      <circle cx="0" cy="2" r="12" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="12" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="10" fill="none" stroke="#a87020" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5.5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3.2" fill="#fff" opacity="0.9"/>
+      <circle cx="3" cy="4" r="1.6" fill="#fff" opacity="0.45"/>
+      <path d="M-24 -5 Q-8 -17 0 -17 Q8 -17 24 -5" fill="#4a3828" opacity="0.28"/>
+      <path d="M-24 -3 Q-10 -15 0 -15 Q10 -15 24 -3" fill="none" stroke="#2a1a10" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-20 10 Q0 15 20 10" fill="none" stroke="#b09070" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- RIGHT EYE -->
+    <g transform="translate(408, 290)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#6a5a40" opacity="0.1"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#f0e8e0"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#d0c0a8" opacity="0.1"/>
+      <circle cx="0" cy="2" r="12" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="12" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="10" fill="none" stroke="#a87020" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5.5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3.2" fill="#fff" opacity="0.9"/>
+      <circle cx="3" cy="4" r="1.6" fill="#fff" opacity="0.45"/>
+      <path d="M-24 -5 Q-8 -17 0 -17 Q8 -17 24 -5" fill="#4a3828" opacity="0.24"/>
+      <path d="M-24 -3 Q-10 -15 0 -15 Q10 -15 24 -3" fill="none" stroke="#2a1a10" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-20 10 Q0 15 20 10" fill="none" stroke="#b09070" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- Eyebrows - fierce, wild -->
+    <path d="M278 264 Q300 248 336 254" fill="none" stroke="#8a7868" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M384 254 Q420 248 442 264" fill="none" stroke="#8a7868" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Lips - fierce, confident -->
+    <path d="M334 380 Q348 372 360 372 Q372 372 386 380" fill="#b07060" opacity="0.55"/>
+    <path d="M334 380 Q344 388 360 392 Q376 388 386 380" fill="#a06050" opacity="0.45"/>
+    <path d="M340 378 Q352 374 360 374 Q368 374 380 378" fill="#c08878" opacity="0.25"/>
+
+    <!-- Ears - beast-like (wolf/canine, Fran-inspired) -->
+    <path d="M248 240 Q230 200 240 160 Q250 180 258 220 Q260 240 256 260 Z" fill="url(#skinBase)" stroke="#b09070" stroke-opacity="0.2" stroke-width="1"/>
+    <path d="M242 170 Q248 185 252 210" fill="none" stroke="#c0a080" stroke-opacity="0.15" stroke-width="1"/>
+    <path d="M472 240 Q490 200 480 160 Q470 180 462 220 Q460 240 464 260 Z" fill="url(#skinBase)" stroke="#b09070" stroke-opacity="0.18" stroke-width="1"/>
+    <path d="M478 170 Q472 185 468 210" fill="none" stroke="#c0a080" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+
+  <!-- HAIR - Silver/white, long wild (Fran style) -->
+  <g>
+    <path d="M238 265 C236 192 260 148 308 128 C338 116 382 116 412 128 C460 148 484 192 482 265 C486 228 488 188 474 158 C456 122 420 102 360 98 C300 102 264 122 246 158 C232 188 234 228 238 265 Z" fill="url(#hairBase)"/>
+    <path d="M238 265 C236 192 260 148 308 128 C338 116 382 116 412 128 C460 148 484 192 482 265 C486 228 488 188 474 158 C456 122 420 102 360 98 C300 102 264 122 246 158 C232 188 234 228 238 265 Z" fill="url(#hairHL)" opacity="0.45"/>
+
+    <!-- Long wild strands - left -->
+    <path d="M246 258 Q242 310 238 380 Q236 440 244 510 Q252 445 254 380 Q256 310 250 270 Z" fill="#d0c8c0" opacity="0.6"/>
+    <path d="M254 242 Q250 295 248 370 Q246 440 254 500 Q262 435 264 370 Q266 295 258 255 Z" fill="#b8b0a8" opacity="0.55"/>
+    <path d="M260 228 Q258 280 256 360 Q254 430 262 490 Q270 425 272 360 Q274 280 264 240 Z" fill="#e0d8d0" opacity="0.5"/>
+
+    <!-- Long wild strands - right -->
+    <path d="M474 258 Q478 310 482 380 Q484 440 476 510 Q468 445 466 380 Q464 310 470 270 Z" fill="#b8b0a8" opacity="0.55"/>
+    <path d="M466 242 Q470 295 472 370 Q474 440 466 500 Q458 435 456 370 Q454 295 462 255 Z" fill="#d0c8c0" opacity="0.5"/>
+    <path d="M460 228 Q462 280 464 360 Q466 430 458 490 Q450 425 448 360 Q446 280 456 240 Z" fill="#e0dcd4" opacity="0.55"/>
+
+    <!-- Top volume - wild, untamed -->
+    <path d="M305 120 Q322 105 345 108 Q335 115 325 128 Z" fill="#e0d8d0" opacity="0.65"/>
+    <path d="M340 112 Q358 100 378 108 Q368 112 355 122 Z" fill="#d0c8c0" opacity="0.6"/>
+    <path d="M375 115 Q395 106 408 118 Q398 118 388 125 Z" fill="#d8d4cc" opacity="0.55"/>
+
+    <!-- Hair highlights -->
+    <path d="M298 140 Q328 128 358 132" stroke="#f0e8e0" stroke-opacity="0.38" stroke-width="2" fill="none"/>
+    <path d="M362 130 Q392 122 418 138" stroke="#e8e0d8" stroke-opacity="0.32" stroke-width="1.5" fill="none"/>
+
+    <!-- Forehead strands - wild -->
+    <path d="M298 228 Q294 205 304 185 Q312 208 306 232 Z" fill="#d0c8c0" opacity="0.5"/>
+    <path d="M330 222 Q328 198 338 180 Q344 205 334 225 Z" fill="#e0d8d0" opacity="0.45"/>
+    <path d="M385 222 Q388 198 396 182 Q400 208 390 228 Z" fill="#b8b0a8" opacity="0.45"/>
+    <path d="M420 230 Q426 208 432 188 Q436 215 428 238 Z" fill="#d0c8c0" opacity="0.5"/>
+
+    <!-- Beast clan marking on forehead -->
+    <g opacity="0.5">
+      <path d="M350 200 L360 188 L370 200 L360 210 Z" fill="none" stroke="#c65f3a" stroke-width="1.5"/>
+      <circle cx="360" cy="200" r="3" fill="#c65f3a" opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- Rim light -->
+  <path d="M258 282 C258 205 295 158 355 158" fill="none" stroke="#c65f3a" stroke-opacity="0.12" stroke-width="3" filter="url(#rimBlur)"/>
+  <path d="M462 282 C462 205 425 158 365 158" fill="none" stroke="#c65f3a" stroke-opacity="0.08" stroke-width="2" filter="url(#rimBlur)"/>
+
+  <!-- Decorative marks -->
+  <g transform="translate(94,94)" opacity="0.9">
+    <path fill="#c65f3a" d="M28 12 C38 38 36 62 24 88 C50 68 56 42 52 14 C62 38 64 62 58 90 C82 66 86 38 76 16 C82 22 88 32 92 44 C88 70 70 90 48 94 C28 90 12 74 8 50 C12 34 18 22 28 12 Z"/>
+  </g>
+  <g transform="translate(548,94)" opacity="0.72">
+    <path fill="#ead8b5" d="M64 12 C42 20 28 42 34 64 C40 84 62 94 84 84 C72 98 48 98 30 84 C8 66 8 32 30 14 C42 4 56 4 64 12 Z"/>
+  </g>
+
+  <!-- Name plate -->
+  <rect x="112" y="672" width="496" height="56" rx="4" fill="#0a0604" opacity="0.8" stroke="#ead8b5" stroke-opacity="0.2"/>
+  <text x="360" y="708" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="800" fill="#f7ebd0">洛嘉</text>
+  <text x="360" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="8" fill="#ead8b5" opacity="0.4">LOJIA</text>
+</svg>

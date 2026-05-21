@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="520" viewBox="0 0 720 792" role="img" aria-label="麦茜 原创拟真人档案肖像">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#1a2818"/>
+      <stop offset="0.35" stop-color="#0a1408"/>
+      <stop offset="0.7" stop-color="#1a2818"/>
+      <stop offset="1" stop-color="#70c870"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="28%" r="52%">
+      <stop offset="0" stop-color="#70c870" stop-opacity="0.3"/>
+      <stop offset="0.5" stop-color="#50a850" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#70c870" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="skinBase" cx="48%" cy="36%" r="55%">
+      <stop offset="0" stop-color="#faf0e8"/>
+      <stop offset="0.3" stop-color="#f0e0d0"/>
+      <stop offset="0.65" stop-color="#e0ccb8"/>
+      <stop offset="1" stop-color="#c8b098"/>
+    </radialGradient>
+    <radialGradient id="skinSSS" cx="52%" cy="54%" r="42%">
+      <stop offset="0" stop-color="#e0c8a0" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#e0c8a0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skinKey" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff8f0" stop-opacity="0.24"/>
+      <stop offset="0.5" stop-color="#fff8f0" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="hairBase" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#f0f0e8"/>
+      <stop offset="0.3" stop-color="#e0e0d0"/>
+      <stop offset="0.7" stop-color="#d0d0c0"/>
+      <stop offset="1" stop-color="#c0c0b0"/>
+    </linearGradient>
+    <linearGradient id="hairHL" x1="0.2" y1="0" x2="0.8" y2="0.8">
+      <stop offset="0" stop-color="#f8f8f0" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#f8f8f0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="50%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#80e080"/>
+      <stop offset="0.3" stop-color="#60c060"/>
+      <stop offset="0.7" stop-color="#40a040"/>
+      <stop offset="1" stop-color="#208020"/>
+    </radialGradient>
+    <radialGradient id="irisDepth" cx="50%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#102810" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#102810" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dressBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f0e0"/>
+      <stop offset="0.5" stop-color="#c0e0c0"/>
+      <stop offset="1" stop-color="#a0d0a0"/>
+    </linearGradient>
+    <linearGradient id="dressOverlay" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#f0f8f0"/>
+      <stop offset="0.5" stop-color="#d8f0d8"/>
+      <stop offset="1" stop-color="#b8e0b8"/>
+    </linearGradient>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur"/>
+      <feOffset dx="0" dy="12" result="offset"/>
+      <feFlood flood-color="#000" flood-opacity="0.45" result="color"/>
+      <feComposite in="color" in2="offset" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="leafGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="rimBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="520" fill="url(#bg)"/>
+  <rect width="360" height="792" fill="#90e090" opacity="0.04"/>
+  <rect x="360" width="360" height="792" fill="#70c870" opacity="0.05"/>
+  <rect width="400" height="520" fill="url(#halo)"/>
+
+  <!-- Nature/leaf particles -->
+  <g opacity="0.2" filter="url(#leafGlow)">
+    <circle cx="140" cy="560" r="3" fill="#70c870"/>
+    <circle cx="580" cy="545" r="2.5" fill="#90e090"/>
+    <circle cx="200" cy="620" r="2" fill="#70c870"/>
+    <circle cx="520" cy="610" r="3" fill="#50a850"/>
+    <circle cx="300" cy="660" r="2" fill="#90e090"/>
+    <circle cx="420" cy="650" r="2.5" fill="#70c870"/>
+    <circle cx="100" cy="680" r="1.5" fill="#90e090"/>
+    <circle cx="620" cy="670" r="2" fill="#70c870"/>
+    <!-- Leaf shapes -->
+    <path d="M135 555 Q145 545 155 555 Q145 550 135 555 Z" fill="#70c870"/>
+    <path d="M565 540 Q575 530 585 540 Q575 535 565 540 Z" fill="#50a850"/>
+  </g>
+
+  <path d="M0 540 Q180 470 360 520 Q540 570 720 490 L720 792 L0 792 Z" fill="#060a04" opacity="0.55"/>
+
+  <!-- Frames -->
+  <rect x="62" y="66" width="596" height="660" rx="6" fill="none" stroke="#ead8b5" stroke-opacity="0.15" stroke-width="1.5"/>
+  <rect x="82" y="86" width="556" height="620" rx="4" fill="none" stroke="#70c870" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <g opacity="0.1" stroke="#ead8b5" stroke-width="1">
+    <line x1="120" y1="608" x2="600" y2="608"/>
+    <line x1="140" y1="628" x2="580" y2="628"/>
+    <line x1="168" y1="648" x2="552" y2="648"/>
+  </g>
+
+  <!-- Body -->
+  <g filter="url(#softShadow)">
+    <!-- Neck -->
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinBase)"/>
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinKey)"/>
+
+    <!-- Nature/dendro dress (Nahida style) -->
+    <path d="M235 515 Q275 472 330 475 L390 475 Q445 472 485 515 Q520 548 535 620 L185 620 Q200 548 235 515 Z" fill="url(#dressBase)"/>
+
+    <!-- Dress overlay -->
+    <path d="M258 500 Q360 490 462 500 Q470 540 464 590 L256 590 Q250 540 258 500 Z" fill="url(#dressOverlay)" opacity="0.4"/>
+
+    <!-- Collar - cute, round -->
+    <path d="M310 475 Q335 468 360 470 Q385 468 410 475 Q400 480 360 478 Q320 480 310 475 Z" fill="#e0f0e0" opacity="0.7"/>
+    <path d="M318 477 Q340 472 360 474 Q380 472 402 477" fill="none" stroke="#c0e0c0" stroke-opacity="0.5" stroke-width="1"/>
+
+    <!-- Leaf/vine belt -->
+    <path d="M248 575 L472 575 L472 590 Q360 586 248 590 Z" fill="#50a850" opacity="0.4"/>
+    <rect x="350" y="573" width="20" height="18" rx="3" fill="#70c870" opacity="0.45"/>
+    <!-- Leaf decoration on belt -->
+    <path d="M355 580 Q360 575 365 580 Q360 585 355 580 Z" fill="#90e090" opacity="0.5"/>
+
+    <!-- Sleeves - puffy, cute -->
+    <path d="M235 515 Q205 530 185 565 Q175 590 182 620 L232 620 Q222 585 235 548 Z" fill="url(#dressBase)" opacity="0.9"/>
+    <path d="M485 515 Q515 530 535 565 Q545 590 538 620 L488 620 Q498 585 485 548 Z" fill="url(#dressBase)" opacity="0.85"/>
+
+    <!-- Sleeve cuffs -->
+    <path d="M182 615 Q208 608 232 615" fill="none" stroke="#90e090" stroke-opacity="0.5" stroke-width="2"/>
+    <path d="M488 615 Q512 608 538 615" fill="none" stroke="#90e090" stroke-opacity="0.5" stroke-width="2"/>
+
+    <!-- Flower accessory on dress -->
+    <g opacity="0.4">
+      <circle cx="360" cy="510" r="8" fill="none" stroke="#70c870" stroke-width="1.5"/>
+      <circle cx="360" cy="510" r="4" fill="#70c870" opacity="0.5"/>
+      <path d="M360 502 L364 508 L360 514 L356 508 Z" fill="#90e090" opacity="0.4"/>
+    </g>
+
+    <!-- Bare feet (Nahida's signature) -->
+    <g opacity="0.6">
+      <ellipse cx="320" cy="618" rx="18" ry="8" fill="url(#skinBase)"/>
+      <ellipse cx="400" cy="618" rx="18" ry="8" fill="url(#skinBase)"/>
+    </g>
+
+    <!-- Dendro vine accents -->
+    <g opacity="0.2">
+      <path d="M200 560 Q195 570 200 580 Q205 575 200 560 Z" fill="#70c870"/>
+      <path d="M520 560 Q525 570 520 580 Q515 575 520 560 Z" fill="#70c870"/>
+    </g>
+  </g>
+
+  <!-- Face -->
+  <g filter="url(#softShadow)">
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinBase)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinSSS)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinKey)"/>
+
+    <!-- Cheek blush - cute, youthful -->
+    <ellipse cx="304" cy="328" rx="22" ry="14" fill="#e0a8a0" opacity="0.18"/>
+    <ellipse cx="416" cy="328" rx="22" ry="14" fill="#e0a8a0" opacity="0.14"/>
+
+    <!-- Nose - small, cute -->
+    <path d="M353 282 Q356 312 351 336 Q359 343 369 336 Q364 312 367 282" fill="none" stroke="#c8b098" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M345 334 Q352 341 360 343 Q368 341 375 334" fill="none" stroke="#c8b098" stroke-opacity="0.25" stroke-width="1"/>
+    <line x1="359" y1="288" x2="357" y2="326" stroke="#faf0e8" stroke-opacity="0.1" stroke-width="1.5"/>
+
+    <!-- LEFT EYE - Large, bright green (Nahida's signature big eyes) -->
+    <g transform="translate(312, 288)">
+      <ellipse cx="0" cy="0" rx="32" ry="22" fill="#607840" opacity="0.12"/>
+      <ellipse cx="0" cy="2" rx="28" ry="18" fill="#f0f8f0"/>
+      <ellipse cx="0" cy="2" rx="28" ry="18" fill="#d0e8d0" opacity="0.1"/>
+      <circle cx="0" cy="2" r="14" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="14" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="12" fill="none" stroke="#40a040" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3.5" fill="#fff" opacity="0.92"/>
+      <circle cx="2" cy="4" r="1.5" fill="#fff" opacity="0.45"/>
+      <path d="M-28 -6 Q-10 -20 0 -20 Q10 -20 28 -6" fill="#405828" opacity="0.28"/>
+      <path d="M-28 -4 Q-12 -18 0 -18 Q12 -18 28 -4" fill="none" stroke="#2a3818" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-24 12 Q0 18 24 12" fill="none" stroke="#c8b098" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- RIGHT EYE -->
+    <g transform="translate(408, 288)">
+      <ellipse cx="0" cy="0" rx="32" ry="22" fill="#607840" opacity="0.1"/>
+      <ellipse cx="0" cy="2" rx="28" ry="18" fill="#f0f8f0"/>
+      <ellipse cx="0" cy="2" rx="28" ry="18" fill="#d0e8d0" opacity="0.1"/>
+      <circle cx="0" cy="2" r="14" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="14" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="12" fill="none" stroke="#40a040" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3.5" fill="#fff" opacity="0.92"/>
+      <circle cx="2" cy="4" r="1.5" fill="#fff" opacity="0.45"/>
+      <path d="M-28 -6 Q-10 -20 0 -20 Q10 -20 28 -6" fill="#405828" opacity="0.24"/>
+      <path d="M-28 -4 Q-12 -18 0 -18 Q12 -18 28 -4" fill="none" stroke="#2a3818" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-24 12 Q0 18 24 12" fill="none" stroke="#c8b098" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- Eyebrows - soft, cute -->
+    <path d="M278 264 Q300 250 336 258" fill="none" stroke="#c0b8a0" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+    <path d="M384 258 Q420 250 442 264" fill="none" stroke="#c0b8a0" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Lips - cute, innocent smile -->
+    <path d="M338 380 Q350 374 360 374 Q370 374 382 380" fill="#d0a098" opacity="0.45"/>
+    <path d="M338 380 Q348 386 360 388 Q372 386 382 380" fill="#c09088" opacity="0.35"/>
+    <path d="M344 378 Q354 375 360 375 Q366 375 376 378" fill="#e0b8b0" opacity="0.2"/>
+
+    <!-- Ears -->
+    <path d="M266 292 Q252 292 252 312 Q252 332 264 335" fill="url(#skinBase)" stroke="#c8b098" stroke-opacity="0.15" stroke-width="1"/>
+    <path d="M454 292 Q468 292 468 312 Q468 332 456 335" fill="url(#skinBase)" stroke="#c8b098" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+
+  <!-- HAIR - White/light green, short with long sidelocks (Nahida style) -->
+  <g>
+    <!-- Hair shadow -->
+    <path d="M240 260 Q240 140 360 130 Q480 140 480 260 Q480 200 460 170 Q430 130 360 120 Q290 130 260 170 Q240 200 240 260 Z" fill="#a0a090" opacity="0.3"/>
+
+    <!-- Hair base volume -->
+    <path d="M238 270 C235 190 260 145 310 122 C345 108 375 108 410 122 C460 145 485 190 482 270 C488 230 490 185 475 155 C455 118 415 98 360 95 C305 98 265 118 245 155 C230 185 232 230 238 270 Z" fill="url(#hairBase)"/>
+    <path d="M238 270 C235 190 260 145 310 122 C345 108 375 108 410 122 C460 145 485 190 482 270 C488 230 490 185 475 155 C455 118 415 98 360 95 C305 98 265 118 245 155 C230 185 232 230 238 270 Z" fill="url(#hairHL)" opacity="0.5"/>
+
+    <!-- Long sidelocks (Nahida's signature) -->
+    <path d="M248 258 Q244 310 240 380 Q238 440 246 510 Q254 445 256 380 Q258 310 252 270 Z" fill="#e0e0d0" opacity="0.6"/>
+    <path d="M256 242 Q252 295 250 370 Q248 440 256 500 Q264 435 266 370 Q268 295 260 255 Z" fill="#d0d0c0" opacity="0.55"/>
+    <path d="M472 258 Q476 310 480 380 Q482 440 474 510 Q466 445 464 380 Q462 310 468 270 Z" fill="#d0d0c0" opacity="0.55"/>
+    <path d="M464 242 Q468 295 470 370 Q472 440 464 500 Q456 435 454 370 Q452 295 458 255 Z" fill="#e0e0d0" opacity="0.5"/>
+
+    <!-- Volume on top -->
+    <path d="M308 125 Q325 108 348 112 Q338 118 325 132 Z" fill="#f0f0e8" opacity="0.6"/>
+    <path d="M342 118 Q362 105 382 114 Q372 116 358 126 Z" fill="#e0e0d0" opacity="0.55"/>
+    <path d="M378 120 Q398 110 412 125 Q402 124 390 132 Z" fill="#f0f0e8" opacity="0.5"/>
+
+    <!-- Hair highlights -->
+    <path d="M280 150 Q320 135 360 140" stroke="#f8f8f0" stroke-opacity="0.35" stroke-width="2" fill="none"/>
+    <path d="M360 138 Q400 130 430 148" stroke="#f0f0e8" stroke-opacity="0.3" stroke-width="1.5" fill="none"/>
+
+    <!-- Forehead strands -->
+    <path d="M298 235 Q294 212 302 192 Q310 212 304 238 Z" fill="#e0e0d0" opacity="0.5"/>
+    <path d="M335 230 Q332 205 340 185 Q346 208 338 232 Z" fill="#f0f0e8" opacity="0.45"/>
+    <path d="M385 230 Q388 205 395 188 Q400 210 392 232 Z" fill="#d0d0c0" opacity="0.45"/>
+    <path d="M420 238 Q426 215 432 195 Q435 218 428 242 Z" fill="#e0e0d0" opacity="0.5"/>
+
+    <!-- Nahida's signature leaf/dendro hair accessory -->
+    <g opacity="0.5">
+      <path d="M420 155 Q430 140 440 148 Q435 155 425 160 Z" fill="#70c870"/>
+      <path d="M425 150 Q435 138 445 145 Q440 152 430 155 Z" fill="#50a850" opacity="0.7"/>
+      <!-- Small flower -->
+      <circle cx="432" cy="148" r="3" fill="#90e090" opacity="0.5"/>
+    </g>
+
+    <!-- Dendro vine in hair -->
+    <g opacity="0.3">
+      <path d="M280 160 Q290 150 300 155 Q295 160 285 165 Z" fill="#70c870"/>
+      <path d="M440 160 Q450 150 460 155 Q455 160 445 165 Z" fill="#70c870"/>
+    </g>
+  </g>
+
+  <!-- Rim light - green -->
+  <path d="M260 282 C260 212 296 164 355 164" fill="none" stroke="#70c870" stroke-opacity="0.12" stroke-width="3" filter="url(#rimBlur)"/>
+  <path d="M460 282 C460 212 424 164 365 164" fill="none" stroke="#70c870" stroke-opacity="0.08" stroke-width="2" filter="url(#rimBlur)"/>
+
+  <!-- Decorative marks -->
+  <g transform="translate(94,94)" opacity="0.85">
+    <!-- Dendro/nature symbol -->
+    <path fill="#70c870" d="M50 15 Q60 30 75 35 Q60 40 50 55 Q40 40 25 35 Q40 30 50 15 Z"/>
+    <circle stroke="#70c870" stroke-width="4" fill="none" cx="50" cy="55" r="20"/>
+  </g>
+  <g transform="translate(548,94)" opacity="0.72">
+    <path stroke="#ead8b5" stroke-width="6" fill="none" d="M30 20 Q50 8 70 20 Q80 40 70 60 Q50 75 30 60 Q20 40 30 20 Z"/>
+    <circle stroke="#ead8b5" stroke-width="4" fill="none" cx="50" cy="40" r="8"/>
+  </g>
+
+  <!-- Name plate -->
+  <rect x="112" y="672" width="496" height="56" rx="4" fill="#060a04" opacity="0.8" stroke="#ead8b5" stroke-opacity="0.2"/>
+  <text x="360" y="708" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="800" fill="#f7ebd0">麦茜</text>
+  <text x="360" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="8" fill="#ead8b5" opacity="0.4">MAGGIE</text>
+</svg>

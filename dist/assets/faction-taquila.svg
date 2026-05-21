@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="塔其拉 原创势力徽记">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#38281e"/>
+      <stop offset="1" stop-color="#0f0b09"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="36" fill="url(#bg)"/>
+  <path d="M80 70 H432 V442 H80 Z" fill="none" stroke="#ead8b5" stroke-opacity="0.25" stroke-width="4"/>
+  <path d="M108 98 H404 V414 H108 Z" fill="none" stroke="#a88f6c" stroke-opacity="0.45" stroke-width="4"/>
+  <circle cx="256" cy="236" r="132" fill="#a88f6c" opacity="0.14"/>
+  <circle cx="256" cy="236" r="98" fill="none" stroke="#59b8c8" stroke-opacity="0.72" stroke-width="8"/>
+  <g transform="translate(176 156) scale(2.5)" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#59b8c8" d="M32 88 V30 L50 12 L68 30 V88 Z"/><path fill="#0f0b09" d="M44 42 H56 V88 H44 Z"/>
+  </g>
+  <rect x="128" y="354" width="256" height="58" rx="6" fill="#0f0b09" opacity="0.76" stroke="#ead8b5" stroke-opacity="0.2"/>
+  <text x="256" y="393" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="800" fill="#f7ebd0">塔其拉</text>
+</svg>

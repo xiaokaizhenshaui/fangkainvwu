@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="520" viewBox="0 0 720 792" role="img" aria-label="闪电 原拟真人档案肖像">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#182838"/>
+      <stop offset="0.35" stop-color="#0a1420"/>
+      <stop offset="0.7" stop-color="#182838"/>
+      <stop offset="1" stop-color="#48a8c0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="28%" r="52%">
+      <stop offset="0" stop-color="#48a8c0" stop-opacity="0.3"/>
+      <stop offset="0.5" stop-color="#2a88a0" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#48a8c0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="skinBase" cx="48%" cy="36%" r="55%">
+      <stop offset="0" stop-color="#f8ece0"/>
+      <stop offset="0.3" stop-color="#f0dcc8"/>
+      <stop offset="0.65" stop-color="#e0c8b0"/>
+      <stop offset="1" stop-color="#c8a890"/>
+    </radialGradient>
+    <radialGradient id="skinSSS" cx="52%" cy="54%" r="42%">
+      <stop offset="0" stop-color="#e0b0a0" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#e0b0a0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skinKey" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff8f0" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#fff8f0" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="hairBase" x1="0.3" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#4a3028"/>
+      <stop offset="0.3" stop-color="#3a2018"/>
+      <stop offset="0.7" stop-color="#2a1410"/>
+      <stop offset="1" stop-color="#1a0a08"/>
+    </linearGradient>
+    <linearGradient id="hairHL" x1="0.2" y1="0" x2="0.8" y2="0.8">
+      <stop offset="0" stop-color="#6a4838" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#6a4838" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="50%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#60c0d0"/>
+      <stop offset="0.3" stop-color="#40a0b8"/>
+      <stop offset="0.7" stop-color="#2080a0"/>
+      <stop offset="1" stop-color="#106080"/>
+    </radialGradient>
+    <radialGradient id="irisDepth" cx="50%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#0a2030" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#0a2030" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dressBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8e0d0"/>
+      <stop offset="0.5" stop-color="#d0c8b8"/>
+      <stop offset="1" stop-color="#b8b0a0"/>
+    </linearGradient>
+    <linearGradient id="dressOverlay" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#f0e8d8"/>
+      <stop offset="0.5" stop-color="#e0d8c8"/>
+      <stop offset="1" stop-color="#c8c0b0"/>
+    </linearGradient>
+    <linearGradient id="sash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#48a8c0"/>
+      <stop offset="0.5" stop-color="#2a88a0"/>
+      <stop offset="1" stop-color="#1a6880"/>
+    </linearGradient>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="blur"/>
+      <feOffset dx="0" dy="12" result="offset"/>
+      <feFlood flood-color="#000" flood-opacity="0.45" result="color"/>
+      <feComposite in="color" in2="offset" operator="in" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sphereGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="rimBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="520" fill="url(#bg)"/>
+  <rect width="360" height="792" fill="#60c8e0" opacity="0.04"/>
+  <rect x="360" width="360" height="792" fill="#48a8c0" opacity="0.05"/>
+  <rect width="400" height="520" fill="url(#halo)"/>
+
+  <!-- Sphere/water particles -->
+  <g opacity="0.2" filter="url(#sphereGlow)">
+    <circle cx="140" cy="560" r="3" fill="#48a8c0"/>
+    <circle cx="580" cy="545" r="2.5" fill="#60c8e0"/>
+    <circle cx="200" cy="620" r="2" fill="#48a8c0"/>
+    <circle cx="520" cy="610" r="3" fill="#2a88a0"/>
+    <circle cx="300" cy="660" r="2" fill="#60c8e0"/>
+    <circle cx="420" cy="650" r="2.5" fill="#48a8c0"/>
+    <circle cx="100" cy="680" r="1.5" fill="#60c8e0"/>
+    <circle cx="620" cy="670" r="2" fill="#48a8c0"/>
+    <!-- Sphere shapes -->
+    <circle cx="140" cy="560" r="6" fill="none" stroke="#48a8c0" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="580" cy="545" r="5" fill="none" stroke="#60c8e0" stroke-opacity="0.35" stroke-width="1"/>
+  </g>
+
+  <path d="M0 540 Q180 470 360 520 Q540 570 720 490 L720 792 L0 792 Z" fill="#060a10" opacity="0.55"/>
+
+  <!-- Frames -->
+  <rect x="62" y="66" width="596" height="660" rx="6" fill="none" stroke="#ead8b5" stroke-opacity="0.15" stroke-width="1.5"/>
+  <rect x="82" y="86" width="556" height="620" rx="4" fill="none" stroke="#48a8c0" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <g opacity="0.1" stroke="#ead8b5" stroke-width="1">
+    <line x1="120" y1="608" x2="600" y2="608"/>
+    <line x1="140" y1="628" x2="580" y2="628"/>
+    <line x1="168" y1="648" x2="552" y2="648"/>
+  </g>
+
+  <!-- Body -->
+  <g filter="url(#softShadow)">
+    <!-- Neck -->
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinBase)"/>
+    <path d="M333 428 Q333 458 329 478 L391 478 Q387 458 387 428 Z" fill="url(#skinKey)"/>
+
+    <!-- Summoner dress (Yuna FFX style) -->
+    <path d="M235 515 Q275 472 330 475 L390 475 Q445 472 485 515 Q520 548 535 620 L185 620 Q200 548 235 515 Z" fill="url(#dressBase)"/>
+
+    <!-- Dress overlay -->
+    <path d="M258 500 Q360 490 462 500 Q470 540 464 590 L256 590 Q250 540 258 500 Z" fill="url(#dressOverlay)" opacity="0.4"/>
+
+    <!-- Collar - asymmetric, one shoulder (Yuna signature) -->
+    <path d="M300 475 Q330 465 360 468 Q390 465 420 475 Q410 484 360 482 Q310 484 300 475 Z" fill="#e8e0d0" opacity="0.7"/>
+    <!-- One-shoulder strap (left) -->
+    <path d="M280 475 Q290 460 310 455 Q320 460 315 475 Z" fill="#d0c8b8" opacity="0.6"/>
+
+    <!-- Blue sash (Yuna's signature) -->
+    <path d="M248 560 L472 560 L472 575 Q360 572 248 575 Z" fill="url(#sash)" opacity="0.6"/>
+    <path d="M260 565 Q360 562 460 565" fill="none" stroke="#60c8e0" stroke-opacity="0.3" stroke-width="1"/>
+
+    <!-- Belt with summoner pendant -->
+    <path d="M248 575 L472 575 L472 590 L248 590 Z" fill="#2a2018" opacity="0.7"/>
+    <rect x="350" y="573" width="20" height="18" rx="3" fill="#48a8c0" opacity="0.45"/>
+    <!-- Sphere pendant -->
+    <circle cx="360" cy="582" r="5" fill="none" stroke="#60c8e0" stroke-opacity="0.5" stroke-width="1"/>
+    <circle cx="360" cy="582" r="2" fill="#48a8c0" opacity="0.4"/>
+
+    <!-- Sleeves - flowing -->
+    <path d="M235 515 Q208 535 188 575 Q178 598 185 620 L230 620 Q222 585 235 550 Z" fill="url(#dressBase)" opacity="0.9"/>
+    <path d="M485 515 Q512 535 532 575 Q542 598 535 620 L490 620 Q498 585 485 550 Z" fill="url(#dressBase)" opacity="0.85"/>
+
+    <!-- Sleeve cuffs with teal trim -->
+    <path d="M185 615 Q208 608 230 615" fill="none" stroke="#48a8c0" stroke-opacity="0.4" stroke-width="2"/>
+    <path d="M490 615 Q512 608 535 615" fill="none" stroke="#48a8c0" stroke-opacity="0.4" stroke-width="2"/>
+
+    <!-- Lace trim on dress -->
+    <path d="M185 618 Q280 625 360 620 Q440 625 535 618" fill="none" stroke="#e0d8c8" stroke-opacity="0.2" stroke-width="1.5"/>
+
+    <!-- Henna/tattoo marks on arm (Yuna's signature) -->
+    <g opacity="0.2">
+      <path d="M200 560 Q195 570 200 580 Q205 575 200 560 Z" fill="#48a8c0"/>
+      <path d="M205 565 Q200 575 205 585 Q210 580 205 565 Z" fill="#2a88a0"/>
+      <path d="M520 560 Q525 570 520 580 Q515 575 520 560 Z" fill="#48a8c0"/>
+      <path d="M515 565 Q520 575 515 585 Q510 580 515 565 Z" fill="#2a88a0"/>
+    </g>
+  </g>
+
+  <!-- Face -->
+  <g filter="url(#softShadow)">
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinBase)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinSSS)"/>
+    <path d="M268 282 C268 212 300 164 360 164 C420 164 452 212 452 282 C452 348 425 406 392 432 Q376 444 360 446 Q344 444 328 432 C295 406 268 348 268 282 Z" fill="url(#skinKey)"/>
+
+    <!-- Cheek blush -->
+    <ellipse cx="304" cy="325" rx="22" ry="14" fill="#e8a0a0" opacity="0.15"/>
+    <ellipse cx="416" cy="325" rx="22" ry="14" fill="#e8a0a0" opacity="0.12"/>
+
+    <!-- Nose -->
+    <path d="M353 282 Q356 312 351 336 Q359 343 369 336 Q364 312 367 282" fill="none" stroke="#b0a098" stroke-opacity="0.38" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M345 334 Q352 341 360 343 Q368 341 375 334" fill="none" stroke="#b0a098" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="359" y1="288" x2="357" y2="326" stroke="#f8f0e8" stroke-opacity="0.1" stroke-width="1.5"/>
+
+    <!-- LEFT EYE - Teal/blue, heterochromia hint (Yuna) -->
+    <g transform="translate(312, 290)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#5a7878" opacity="0.12"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#f0f4f0"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#d0d8d0" opacity="0.1"/>
+      <circle cx="0" cy="2" r="12" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="12" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="10" fill="none" stroke="#2080a0" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3" fill="#fff" opacity="0.9"/>
+      <circle cx="2" cy="4" r="1.5" fill="#fff" opacity="0.4"/>
+      <path d="M-24 -5 Q-8 -17 0 -17 Q8 -17 24 -5" fill="#3a5858" opacity="0.28"/>
+      <path d="M-24 -3 Q-10 -15 0 -15 Q10 -15 24 -3" fill="none" stroke="#1a3838" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-20 10 Q0 15 20 10" fill="none" stroke="#b0a098" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- RIGHT EYE -->
+    <g transform="translate(408, 290)">
+      <ellipse cx="0" cy="0" rx="30" ry="18" fill="#5a7878" opacity="0.1"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#f0f4f0"/>
+      <ellipse cx="0" cy="2" rx="24" ry="13" fill="#d0d8d0" opacity="0.1"/>
+      <circle cx="0" cy="2" r="12" fill="url(#iris)"/>
+      <circle cx="0" cy="2" r="12" fill="url(#irisDepth)"/>
+      <circle cx="0" cy="2" r="10" fill="none" stroke="#2080a0" stroke-opacity="0.4" stroke-width="0.8"/>
+      <circle cx="0" cy="2" r="5" fill="#0a0a0a"/>
+      <circle cx="-3" cy="-2" r="3" fill="#fff" opacity="0.9"/>
+      <circle cx="2" cy="4" r="1.5" fill="#fff" opacity="0.4"/>
+      <path d="M-24 -5 Q-8 -17 0 -17 Q8 -17 24 -5" fill="#3a5858" opacity="0.24"/>
+      <path d="M-24 -3 Q-10 -15 0 -15 Q10 -15 24 -3" fill="none" stroke="#1a3838" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-20 10 Q0 15 20 10" fill="none" stroke="#b0a098" stroke-opacity="0.3" stroke-width="1.2"/>
+    </g>
+
+    <!-- Eyebrows - gentle, determined -->
+    <path d="M282 268 Q304 254 338 260" fill="none" stroke="#3a2018" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+    <path d="M382 260 Q416 254 438 268" fill="none" stroke="#3a2018" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Lips - gentle smile -->
+    <path d="M336 380 Q348 373 360 373 Q372 373 384 380" fill="#c08880" opacity="0.5"/>
+    <path d="M336 380 Q346 387 360 390 Q374 387 384 380" fill="#b07870" opacity="0.4"/>
+    <path d="M342 378 Q352 374 360 374 Q368 374 378 378" fill="#d0a8a0" opacity="0.2"/>
+
+    <!-- Ears -->
+    <path d="M266 292 Q252 292 252 312 Q252 332 264 335" fill="url(#skinBase)" stroke="#b0a098" stroke-opacity="0.15" stroke-width="1"/>
+    <path d="M454 292 Q468 292 468 312 Q468 332 456 335" fill="url(#skinBase)" stroke="#b0a098" stroke-opacity="0.12" stroke-width="1"/>
+  </g>
+
+  <!-- HAIR - Brown/dark, long with side ponytail (Yuna style) -->
+  <g>
+    <!-- Hair shadow -->
+    <path d="M240 260 Q240 140 360 130 Q480 140 480 260 Q480 200 460 170 Q430 130 360 120 Q290 130 260 170 Q240 200 240 260 Z" fill="#1a0a08" opacity="0.4"/>
+
+    <!-- Hair base volume -->
+    <path d="M238 270 C235 190 260 145 310 122 C345 108 375 108 410 122 C460 145 485 190 482 270 C488 230 490 185 475 155 C455 118 415 98 360 95 C305 98 265 118 245 155 C230 185 232 230 238 270 Z" fill="url(#hairBase)"/>
+    <path d="M238 270 C235 190 260 145 310 122 C345 108 375 108 410 122 C460 145 485 190 482 270 C488 230 490 185 475 155 C455 118 415 98 360 95 C305 98 265 118 245 155 C230 185 232 230 238 270 Z" fill="url(#hairHL)" opacity="0.4"/>
+
+    <!-- Long strands - left -->
+    <path d="M248 258 Q244 310 240 380 Q238 440 246 510 Q254 445 256 380 Q258 310 252 270 Z" fill="#3a2018" opacity="0.6"/>
+    <path d="M256 242 Q252 295 250 370 Q248 440 256 500 Q264 435 266 370 Q268 295 260 255 Z" fill="#2a1410" opacity="0.55"/>
+    <path d="M262 228 Q260 280 258 360 Q256 430 264 490 Q272 425 274 360 Q276 280 266 240 Z" fill="#4a3028" opacity="0.5"/>
+
+    <!-- Side ponytail (Yuna's signature - right side) -->
+    <path d="M460 220 Q490 260 500 330 Q508 400 498 470 Q488 400 480 330 Q475 260 460 220 Z" fill="#3a2018" opacity="0.6"/>
+    <path d="M468 230 Q498 270 508 340 Q514 410 504 480 Q494 410 486 340 Q480 270 468 230 Z" fill="#4a3028" opacity="0.55"/>
+    <!-- Hair tie/ribbon -->
+    <g opacity="0.6">
+      <circle cx="470" cy="225" r="8" fill="none" stroke="#48a8c0" stroke-width="1.5"/>
+      <circle cx="470" cy="225" r="4" fill="#48a8c0" opacity="0.4"/>
+    </g>
+
+    <!-- Volume on top -->
+    <path d="M308 125 Q325 108 348 112 Q338 118 325 132 Z" fill="#4a3028" opacity="0.6"/>
+    <path d="M342 118 Q362 105 382 114 Q372 116 358 126 Z" fill="#3a2018" opacity="0.55"/>
+    <path d="M378 120 Q398 110 412 125 Q402 124 390 132 Z" fill="#4a3830" opacity="0.5"/>
+
+    <!-- Hair highlights -->
+    <path d="M280 150 Q320 135 360 140" stroke="#6a4838" stroke-opacity="0.3" stroke-width="2" fill="none"/>
+    <path d="M360 138 Q400 130 430 148" stroke="#5a3828" stroke-opacity="0.25" stroke-width="1.5" fill="none"/>
+
+    <!-- Forehead strands -->
+    <path d="M298 235 Q294 212 302 192 Q310 212 304 238 Z" fill="#3a2018" opacity="0.5"/>
+    <path d="M335 230 Q332 205 340 185 Q346 208 338 232 Z" fill="#4a3028" opacity="0.45"/>
+    <path d="M385 230 Q388 205 395 188 Q400 210 392 232 Z" fill="#2a1410" opacity="0.45"/>
+    <path d="M420 238 Q426 215 432 195 Q435 218 428 242 Z" fill="#3a2018" opacity="0.5"/>
+
+    <!-- Yuna's signature feather hair accessory -->
+    <g opacity="0.5">
+      <path d="M420 155 Q430 140 440 148 Q435 155 425 160 Z" fill="#48a8c0"/>
+      <path d="M425 150 Q435 138 445 145 Q440 152 430 155 Z" fill="#2a88a0" opacity="0.7"/>
+    </g>
+  </g>
+
+  <!-- Rim light - teal -->
+  <path d="M260 282 C260 212 296 164 355 164" fill="none" stroke="#48a8c0" stroke-opacity="0.12" stroke-width="3" filter="url(#rimBlur)"/>
+  <path d="M460 282 C460 212 424 164 365 164" fill="none" stroke="#48a8c0" stroke-opacity="0.08" stroke-width="2" filter="url(#rimBlur)"/>
+
+  <!-- Decorative marks -->
+  <g transform="translate(94,94)" opacity="0.85">
+    <!-- Summoner star/sphere symbol -->
+    <circle stroke="#48a8c0" stroke-width="6" fill="none" cx="50" cy="50" r="30"/>
+    <circle fill="#48a8c0" cx="50" cy="50" r="8"/>
+    <path stroke="#48a8c0" stroke-width="3" fill="none" d="M50 20 L50 80 M20 50 L80 50"/>
+  </g>
+  <g transform="translate(548,94)" opacity="0.72">
+    <path stroke="#ead8b5" stroke-width="6" fill="none" d="M30 20 Q50 8 70 20 Q80 40 70 60 Q50 75 30 60 Q20 40 30 20 Z"/>
+    <circle stroke="#ead8b5" stroke-width="4" fill="none" cx="50" cy="40" r="8"/>
+  </g>
+
+  <!-- Name plate -->
+  <rect x="112" y="672" width="496" height="56" rx="4" fill="#060a10" opacity="0.8" stroke="#ead8b5" stroke-opacity="0.2"/>
+  <text x="360" y="708" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="800" fill="#f7ebd0">闪电</text>
+  <text x="360" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="8" fill="#ead8b5" opacity="0.4">LIGHTNING</text>
+</svg>
